@@ -242,9 +242,9 @@ QuestTranslator_QuestData = {
     ["25"] = {
         ["Title"]="Stonetalon Duraksaması",
         ["Description"]="İşe yarar biri olmak istiyorsan, neden Talondeep Yolu yakınındaki durumla ilgilenmiyorsun?NEW_LINEAshenvale ile Stonetalon arasındaki nakliyeler, gölün canlanıp yaklaşan her şeye... yani yoldaki herkese saldırması yüzünden durma noktasına geldi. Oradaki su elementallerine çekiç indirmekten daha da yararlı olacak şey, Mystral Gölü'ndeki gözetleme çardağını keşfedecek biridir - yakındaki İttifak karakoluna net bir bakış açısı olan çardak.NEW_LINEİşe yarar olmaya hazır mısın?",
-        ["Objectives"]="Talondeep Yolu'nun tam doğusunda ve Splintertree Karakolu'nun güneybatısında yer alan Mystral Gölü'ndeki 12 Kirletilmiş Su Elementali'ni bertaraf edin.NEW_LİNEMystral Gölü'ndeki yakındaki İttifak karakoluna bakan gözetleme çardağını keşfedin.NEW_LİNEAshenvale'deki Splintertree Karakolu'nda bulunan Mastok Wrilehiss'e dönün.",
+        ["Objectives"]="Talondeep Yolu'nun tam doğusunda ve Splintertree Karakolu'nun güneybatısında yer alan Mystral Gölü'ndeki 12 Kirletilmiş Su Elementali'ni bertaraf edin.NEW_LINEMystral Gölü'ndeki yakındaki İttifak karakoluna bakan gözetleme çardağını keşfedin.NEW_LINEAshenvale'deki Splintertree Karakolu'nda bulunan Mastok Wrilehiss'e dönün.",
         ["Progress"]="Döndün mü bile? Dışarıda durum nasıl - senin sayende hepsi temizlendi mi?",
-        ["Completion"]="Evet, birinin dışarıdaki gölü Barrens'taki bir toz hortumu gibi tarumar ettiğini duydum. Söylenenlere bakılırsa, İttifak dostlarımızı gözaltında tutmak için orada olası bir gözlem alanı bile kurabiliriz. Tabii bunu gizli tutmayı başarabilirsek...NEW_LİNEGörünüşe göre en nihayetinde epey işe yaradın; burası ile Stonetalon arasındaki nakliyeler artık daha rahat bir zaman geçirecektir. Bunu al - bunu hak ettin.",
+        ["Completion"]="Evet, birinin dışarıdaki gölü Barrens'taki bir toz hortumu gibi tarumar ettiğini duydum. Söylenenlere bakılırsa, İttifak dostlarımızı gözaltında tutmak için orada olası bir gözlem alanı bile kurabiliriz. Tabii bunu gizli tutmayı başarabilirsek...NEW_LINEGörünüşe göre en nihayetinde epey işe yaradın; burası ile Stonetalon arasındaki nakliyeler artık daha rahat bir zaman geçirecektir. Bunu al - bunu hak ettin.",
         ["minlevel"]="0",
         ["questlevel"]="0",
     }, -- end Stonetalon Duraksaması
@@ -1888,10 +1888,10 @@ QuestTranslator_QuestData = {
     -- Bir Kaya ile Bir Deve-Dikeni-Kürkü Arasında
     ["216"] = {
     ["Title"]="Bir Kaya ile Bir Deve-Dikeni-Kürkü Arasında",
-    ["Description"]="Deve-Dikeni-Kürkü furbolgları genişlememizi tehdit ediyor! Doğu tarafımızdaki Deve-Dikeni-Kürkü Köyü, buradaki bizler ile Splintertree Karakolu arasındaki yolu tıkıyor. Bu yol Astranaar köyünü etrafından dolaşmamızı sağlayan bir yol; bu yol olmadan İttifak'a fazladan bir genişleme yolu vermiş oluyoruz.NEW_LINE<name>, böyle bir genişleme yolu açığına... izin veremeyiz!NEW_LINEDeve-Dikeni-Kürkü Köyü'ne git ve furbolgların sayısını azalt. Bu görev için sana bir tazminat verilecek, ama daha da önemlisi Güruh için görevini yapmış olacaksın!",
+    ["Description"]="Deve-Dikeni-Kürkü furbolgları genişlememizi tehdit ediyor! Doğu tarafımızdaki Deve-Dikeni-Kürkü Köyü, buradaki bizler ile Splintertree Karakolu arasındaki yolu tıkıyor. Bu yol Astranaar köyünü etrafından dolaşmamızı sağlayan bir yol; bu yol olmadan İttifak'a fazladan bir genişleme yolu vermiş oluyoruz.NEW_LINEYOUR_NAME, böyle bir genişleme yolu açığına... izin veremeyiz!NEW_LINEDeve-Dikeni-Kürkü Köyü'ne git ve furbolgların sayısını azalt. Bu görev için sana bir tazminat verilecek, ama daha da önemlisi Güruh için görevini yapmış olacaksın!",
     ["Objectives"]="12 Deve-Dikeni-Kürkü İntikamcısı ve 12 Deve-Dikeni-Kürkü Şamanı ortadan kaldırın; çoğu Zoram Kumsalı'nın doğusundaki Deve-Dikeni-Kürkü Köyü'nde bulunur. Tamamlandığında Ashenvale'deki Zoram'gar Karakolu'nda bulunan Karang Amakkar'a dönün.",
     ["Progress"]="Savaşı Deve-Dikeni-Kürkü'ne taşıdın mı? Üslerimiz arasında açık bir yol olduğunda, tüm Ashenvale'i ele geçirme şansımız katlanarak artar.",
-    ["Completion"]="Aferin <class>, aferin! Furbolgları seyreltmek için birlik göndermeye devam edeceğim, ama en azından İttifak bulaşmalarından uzak kalacak farklı bir yola güvenebileceğim. Güruh'un Ashenvale fethi artık tam gaz devam ediyor!NEW_LINEBugün ödemeni hak ettin kahraman. Seni selamlıyorum!",
+    ["Completion"]="Aferin YOUR_CLASS, aferin! Furbolgları seyreltmek için birlik göndermeye devam edeceğim, ama en azından İttifak bulaşmalarından uzak kalacak farklı bir yola güvenebileceğim. Güruh'un Ashenvale fethi artık tam gaz devam ediyor!NEW_LINEBugün ödemeni hak ettin kahraman. Seni selamlıyorum!",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Bir Kaya ile Bir Deve-Dikeni-Kürkü Arasında
@@ -4663,7 +4663,7 @@ QuestTranslator_QuestData = {
     -- Saldırı Zamanı
     ["494"] = {
     ["Title"]="Saldırı Zamanı",
-    ["Description"]="Sessiz ol ve dikkatini ver, <class>.NEW_LINEHillsbrad kasabasını gözlemlemek için bu mevziye gönderildim. Görevim bir keşif görevi. Tarren Değirmeni'ndeki Yüksek İnfazcı Darthalia'da hemen haber göndermen hayati önem taşıyor. Ben Ölümavcısı Lesh'in şu mesajı gönderdiğini ona ilet:NEW_LINE\"Batıdan gelen karga çığlığı çağırıyor.\"NEW_LINEDoğuya giden yolu takip et ve tabelalara çok dikkat et. Şimdi acele et! Tarren Değirmeni'ne doğru yola koyul, hem de acilen!",
+    ["Description"]="Sessiz ol ve dikkatini ver, YOUR_CLASS.NEW_LINEHillsbrad kasabasını gözlemlemek için bu mevziye gönderildim. Görevim bir keşif görevi. Tarren Değirmeni'ndeki Yüksek İnfazcı Darthalia'da hemen haber göndermen hayati önem taşıyor. Ben Ölümavcısı Lesh'in şu mesajı gönderdiğini ona ilet:NEW_LINE\"Batıdan gelen karga çığlığı çağırıyor.\"NEW_LINEDoğuya giden yolu takip et ve tabelalara çok dikkat et. Şimdi acele et! Tarren Değirmeni'ne doğru yola koyul, hem de acilen!",
     ["Objectives"]="Ölümavcısı Lesh'in mesajını Tarren Değirmeni'ndeki Yüksek İnfazcı Darthalia'ya iletmek için Tarren Değirmeni'ne seyahat edin.",
     ["Progress"]="",
     ["Completion"]="Batıdan gelen karga çığlığı çağırıyor mu?NEW_LINEHarika haber! Hillsbrad saldırıya hazır. Yıkım planımızı şimdi gerçekleştirebiliriz. Varimathras memnun kalacak.",
@@ -5015,10 +5015,10 @@ QuestTranslator_QuestData = {
     -- Hillsbrad Muharebesi
     ["527"] = {
     ["Title"]="Hillsbrad Muharebesi",
-    ["Description"]="Benimle konuşurken hazırolda dur, <class>.NEW_LINEDoğrudan Varimathras'ın komutası altındayım. Simyacılarımız yeni veba ilacını geliştirene kadar insan istilasını bastıracağız.NEW_LINEİstihbaratımız Hillsbrad kasabasının saldırıya açık olduğuna inanmamıza yol açıyor. İlk göreviniz onların yiyecek arzını ve altyapısını bozmayı hedefliyor.NEW_LINEBatıya seyahat et. Hillsbrad Tarlaları'nın en kuzeyindeki çiftliklere baskın yap. Mülk sahipleri Çiftçi Ray ve Çiftçi Getz'in de idam edildiğinden emin ol.",
+    ["Description"]="Benimle konuşurken hazırolda dur, YOUR_CLASS.NEW_LINEDoğrudan Varimathras'ın komutası altındayım. Simyacılarımız yeni veba ilacını geliştirene kadar insan istilasını bastıracağız.NEW_LINEİstihbaratımız Hillsbrad kasabasının saldırıya açık olduğuna inanmamıza yol açıyor. İlk göreviniz onların yiyecek arzını ve altyapısını bozmayı hedefliyor.NEW_LINEBatıya seyahat et. Hillsbrad Tarlaları'nın en kuzeyindeki çiftliklere baskın yap. Mülk sahipleri Çiftçi Ray ve Çiftçi Getz'in de idam edildiğinden emin ol.",
     ["Objectives"]="6 Hillsbrad Çiftlik İşçisi, 6 Hillsbrad Çiftçisi, Çiftçi Ray ve Çiftçi Getz'i öldürün ve Tarren Değirmeni'ndeki Darthalia'ya rapor verin.",
     ["Progress"]="Varimathras ve Karanlık Leydi'nin doğrudan komutası altındaki Tarren Değirmeni'nin Yüksek İnfazcısı olarak, emrime uymakla yükümlüsünüz.NEW_LINEBelki de İttifak ile olan bu savaşı hafife alıyorsunuzdur? Eğer durum buysa, tam burada ve şu anda kafanızı kesmeliyim. Aksi takdirde, emredildiği gibi batıya Hillsbrad kasabasına gidin ve insanlara karşı savaşın.NEW_LINERahat.",
-    ["Completion"]="Rahat ol, <class>. Muharebeden döndüğünü görüyorum. Kaynaklarım Hillsbrad cephesinde iyi performans gösterdiğini söylüyor.",
+    ["Completion"]="Rahat ol, YOUR_CLASS. Muharebeden döndüğünü görüyorum. Kaynaklarım Hillsbrad cephesinde iyi performans gösterdiğini söylüyor.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Hillsbrad Muharebesi
@@ -7251,7 +7251,7 @@ QuestTranslator_QuestData = {
         ["Title"] = "Raptor Boynuzları",
         ["Description"] = "Çoraklar'ın raptorları diğer diyarlardaki raptorlardan daha zekidir. Ve bence tüm o zeka boynuzlarında saklanıyor! Eğer öyleyse, boynuzlarını öğütüp toz haline getirebilir ve bunu \"zeka içecekleri\" yapmak için kullanabilirim. Onları bir servet karşılığında satabilirim!!!\n\nVe sen bana yardım edebilirsin. Günpulu tırpanpençelerden sağlam raptor boynuzları bul bana. Çoraklar'ın güneyinde ve Ashenvale Ormanı sınırına yakın kuzey Çoraklar'da dolanırlar.",
         ["Objectives"] = "Günpulu Tırpanpençelerden 5 Sağlam Raptor Boynuzu topla ve onları Cırcır'daki Mebok Mizzyrix'e getir.",
-        ["Progress"] = "Boynuzları aldın mı, <name>? Bu şeyler bana bir servet kazandıracak!",
+        ["Progress"] = "Boynuzları aldın mı, YOUR_NAME? Bu şeyler bana bir servet kazandıracak!",
         ["Completion"] = "Harika, onları bulmuşsun! Şimdi tek yapmam gereken onları öğütüp biraz şarapla karıştırmak ve...",
         ["minlevel"] = "0",
         ["questlevel"] = "0"
@@ -7283,7 +7283,7 @@ QuestTranslator_QuestData = {
         ["Description"] = "Çok uzun zaman önce değil, nöbetçi kulemizden bir gümüş sevkiyatı çalındı. Dörtyol'daki muhafızlarının maaşı olarak ayrılmıştı ve o gümüşü geri istiyoruz.\n\nGarip olan şu ki... hırsızlık gecesi hırsızlardan birini yakaladık. Ve... o bir raptordu! İnanılmaz!\n\nRaptorların gümüşle ne yapacağını bilmiyorum. Ama umurumda da değil -- raptorların ölmesini istiyorum ki bir daha bizden çalmasınlar!\n\nÇoraklar'da raptor avla. Bana onların kafalarını topla!",
         ["Objectives"] = "Dörtyol'daki Gazrog'a 12 Raptor Kafası getir.",
         ["Progress"] = "O kafaları getirdin mi, YOUR_NAME?",
-        ["Completion"] = "Raptorlardan kurtuldun!\n\nTeşekkür ederim, YOUR_NAME. Sen değerli bir <class>'sın.",
+        ["Completion"] = "Raptorlardan kurtuldun!\n\nTeşekkür ederim, YOUR_NAME. Sen değerli bir YOUR_CLASS'sın.",
         ["minlevel"] = "0",
         ["questlevel"] = "0"
     },
@@ -7356,7 +7356,7 @@ QuestTranslator_QuestData = {
         ["Description"] = "Teğmenler ve alt kademedekilerle o kadar iyi iş çıkardın ki benim için son bir şey daha yapmanı istiyorum.\n\nSerena Kantüy, epey zaman önce Rexxar tarafından katledilen Kantüy adındaki bir harpinin kız kardeşidir. Görünüşe göre Orda kervanlarına yapılan bu saldırılar, kız kardeşinin ölümünün intikamıdır.\n\nOnun boğazını kesip bana kafasını getirmene ihtiyacım var. Onu yola çıkaracağımız bir sonraki kervana yerleştirmek istiyorum... O harpilerin düşünecek bir şeyleri olsun.\n\nSerena'yı Kuru Tepeler'in yukarısındaki cadı ininde bulabilirsin.",
         ["Objectives"] = "Serena Kantüy'ı katlet ve kafasını Çaprazyollar'daki Darsok Hızlıhançer'e getir.",
         ["Progress"] = "Serena'nın kafasını görene kadar hiçbir şey alamayacaksın.",
-        ["Completion"] = "HA! Aferin, <name>! Çok iyi iş... Bu görevin üstesinden gelebileceğinden emin değildim ama bayağı gözü kara bir katil olduğunu kanıtladın. Harpi salgınını bastırmamıza yardım ettiğin için sana tekrar teşekkür ederim. İşte ödülün, iyi kullan.",
+        ["Completion"] = "HA! Aferin, YOUR_NAME! Çok iyi iş... Bu görevin üstesinden gelebileceğinden emin değildim ama bayağı gözü kara bir katil olduğunu kanıtladın. Harpi salgınını bastırmamıza yardım ettiğin için sana tekrar teşekkür ederim. İşte ödülün, iyi kullan.",
         ["minlevel"] = "0",
         ["questlevel"] = "0"
     },
@@ -7601,10 +7601,10 @@ QuestTranslator_QuestData = {
 
     ["899"] = {
         ["Title"] = "Nefretle Tüketilmiş",
-        ["Description"] = "Belki belirsizliğin acısını biliyorsundur, belki de bilmiyorsundur, <class>. Ama şunu bil: Her gün güneşin doğuşundan batışına kadar burada dikilip ufku o canavarlardan daha fazlası için gözlüyorum. O zamandan beri karşılaştığım her domuz adamı öldürdüm ama kanlarına olan susuzluğum darmadağın olmuş değil. Belki de kuzeye, Dörtyola'a gitmek yerine Taurajo'ya gitmeliydim.\n\nSen, <class>--bana yardım edebilirsin.\n\nÖldür onları. Öldürebildiğin kadarını öldür. Bana azı dişlerini getir, ölümlerini birlikte kutlayalım.",
+        ["Description"] = "Belki belirsizliğin acısını biliyorsundur, belki de bilmiyorsundur, YOUR_CLASS. Ama şunu bil: Her gün güneşin doğuşundan batışına kadar burada dikilip ufku o canavarlardan daha fazlası için gözlüyorum. O zamandan beri karşılaştığım her domuz adamı öldürdüm ama kanlarına olan susuzluğum darmadağın olmuş değil. Belki de kuzeye, Dörtyola'a gitmek yerine Taurajo'ya gitmeliydim.\n\nSen, YOUR_CLASS--bana yardım edebilirsin.\n\nÖldür onları. Öldürebildiğin kadarını öldür. Bana azı dişlerini getir, ölümlerini birlikte kutlayalım.",
         ["Objectives"] = "Dörtyollar'daki Mankrik'e 60 Çalısırtı Okokuyuz Azı Dişi getir.",
-        ["Progress"] = "Okokuyuzlar bunun bedelini ödeyecek, <name>. Yemin ederim.",
-        ["Completion"] = "<class>, görevimi ciddiye alıyorsun ve bunun için sana teşekkür ederim.\n\nİntikam arzum sürmekle birlikte, en azından okokuyuzların kendilerinin de acıyı tattığını görerek gülümseyebiliyorum.",
+        ["Progress"] = "Okokuyuzlar bunun bedelini ödeyecek, YOUR_NAME. Yemin ederim.",
+        ["Completion"] = "YOUR_CLASS, görevimi ciddiye alıyorsun ve bunun için sana teşekkür ederim.\n\nİntikam arzum sürmekle birlikte, en azından okokuyuzların kendilerinin de acıyı tattığını görerek gülümseyebiliyorum.",
         ["minlevel"] = "0",
         ["questlevel"] = "0"
     },
@@ -9797,10 +9797,10 @@ QuestTranslator_QuestData = {
     -- Melor Haber Gönderiyor
     ["1130"] = {
     ["Title"]="Melor Haber Gönderiyor",
-    ["Description"]="<name>, Melor Taştoynak başardıklarını duydu ve önünde bir yol belirledi.NEW_LİNEEğer bu yolu tutmak istiyorsan, Thunder Bluff'a git ve Melor ile konuş. Onu Avcı Tepesi'nde bulacaksın.",
+    ["Description"]="YOUR_NAME, Melor Taştoynak başardıklarını duydu ve önünde bir yol belirledi.NEW_LINEEğer bu yolu tutmak istiyorsan, Thunder Bluff'a git ve Melor ile konuş. Onu Avcı Tepesi'nde bulacaksın.",
     ["Objectives"]="Thunder Bluff'taki Melor Taştoynak ile konuşun.",
     ["Progress"]="",
-    ["Completion"]="Demek geldin, <name>. Peki, uzak diyarlara yolculuk etmeye hazır mısın?NEW_LİNEÖyleyse genç <class>, dinlemeye devam et...",
+    ["Completion"]="Demek geldin, YOUR_NAME. Peki, uzak diyarlara yolculuk etmeye hazır mısın?NEW_LINEÖyleyse genç YOUR_CLASS, dinlemeye devam et...",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Melor Haber Gönderiyor
@@ -16075,7 +16075,7 @@ QuestTranslator_QuestData = {
         ["Title"] = "Wenikee Cıvatakovası",
         ["Description"] = "Sanırım o Samoflanç'ı kırmış olabilirim. Bu hiç iyi değil, çünkü Yeraltı Şehri'ndeki meslektaşlarıma ondan çoktan bahsettim ve epey ilgilerini çekti. Onu tamir etmenin bir yolunu bulmalıyız!\n\nKırık samoflanç'ı Çoraklar ile Külvadisi arasındaki Orda karargahı olan Mor'shan Surları'nın hemen güneyindeki Wenikee Cıvatakovası'na götür. Kendisi çok zeki ve meraklıdır. Ona samoflanç'ı gösterirsen, onu tamir etme fırsatının üzerine atlayacağına bahse girerim.",
         ["Objectives"] = "Kırık Samoflanç'ı Wenikee Cıvatakovası'na getir.",
-        ["Progress"] = "İşimle çok meşgulüm, <class>. Bana getirdiğin bir şey yoksa, yoluna devam etsen iyi olur...",
+        ["Progress"] = "İşimle çok meşgulüm, YOUR_CLASS. Bana getirdiğin bir şey yoksa, yoluna devam etsen iyi olur...",
         ["Completion"] = "Oh, bu da ne? Bir samoflanç mı diyorsun? Samoflanç da ne??\n\nAh... ama elinde tuttuğunda nasıl hareket ettiğine bir baksana. Ve içinde karmaşık dişlilerin sesi var. Oh tanrım! Onu tamir etmek ve ne işe yaradığını görmek istiyorum, sen de istemiyor musun??",
         ["minlevel"] = "0",
         ["questlevel"] = "0"
@@ -16085,7 +16085,7 @@ QuestTranslator_QuestData = {
         ["Title"] = "Külçe Mermileri",
         ["Description"] = "Bu samoflanç'ı tamir etmek istiyorum ancak bunu yapmak için bazı malzemelere ihtiyacım olacak. On yedi nokta beş kalibrelik külçe mermilerim tükendi ve önümdeki iş için bunlardan bir sürü gerekecek.\n\nOnları alabileceğin en yakın yer doğudaki Balçık Bataklığı'dır. Girişim Şirketi onları genellikle alet kovalarında tutar. Balçık Bataklığı'na git ve orada bulduğun alet kovalarının içine bak, ardından yeterince külçe mermisi topladığında bana geri dön.",
         ["Objectives"] = "Çoraklar'daki Wenikee Cıvatakovası'na 15 Külçe Mermisi getir.",
-        ["Progress"] = "Külçe mermilerini aldın mı, <name>? Gözüm bu Samoflanç'ın üzerindeydi ve onunla kurcalamak için sabırsızlanıyorum.",
+        ["Progress"] = "Külçe mermilerini aldın mı, YOUR_NAME? Gözüm bu Samoflanç'ın üzerindeydi ve onunla kurcalamak için sabırsızlanıyorum.",
         ["Completion"] = "Harika, onları bulmuşsun! Şimdi işe koyulabilirim...",
         ["minlevel"] = "0",
         ["questlevel"] = "0"
@@ -16808,10 +16808,10 @@ QuestTranslator_QuestData = {
     -- Suikast Planı
     ["4881"] = {
     ["Title"]="Suikast Planı",
-    ["Description"]="Tauren Kanati Greycloud, Thousand Needles'da bir av kampı kurma cesaretini gösteriyor. Bu av kampını ve onu takip edebilecek herkesi ortadan kaldırmak için onu öldürmeliyiz. Büyük Asansör'ün güneybatısındaki küçük karakolda birleşeceğiz.",
-    ["Objectives"]="Whitereach Karakolu'ndaki Kanati Greycloud'u onu öldürme planına karşı uyarın.",
+    ["Description"]="Tauren, Kanati Gribulut(Kanati Greycloud), Thousand Needles'ta bir av kampı kuracak kadar cesur. Bu av kampından ve onu takip edebilecek herkesden kurtulmak için onu öldürmeliyiz. Great Lift'in güneybatısındaki küçük karakolda toplanacağız.",
+    ["Objectives"]="Whitereach Karakolu'ndaki Kanati Gribulut(Kanati Greycloud)'u onu öldürme planına karşı uyarın.",
     ["Progress"]="",
-    ["Completion"]="Beni öldürmeye mi geldiler? Onlara bir Tauren'in nasıl dövüştüğünü göstereceğim!",
+    ["Completion"]="Beni öldürmeye mi geliyorlar? Bir Tauren'in nasıl savaştığını onlara göstereceğim!",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Suikast Planı
@@ -16904,16 +16904,16 @@ QuestTranslator_QuestData = {
     ["questlevel"]="0",
     }, -- end Orahil'in Küresi Bilgisi
 
-    -- Kanati Greycloud'u Koruyun
+    -- Kanati Gribulut(Kanati Greycloud)'u Koruyun
     ["4966"] = {
-    ["Title"]="Kanati Greycloud'u Koruyun",
+    ["Title"]="Kanati Gribulut(Kanati Greycloud)'u Koruyun",
     ["Description"]="Ama düşündüğümden daha fazla centaur olabilir, senden rica ediyorum, YOUR_NAME Bu alçak katillere karşı benimle birlikte savaşmanı istiyorum.",
     ["Objectives"]="Kanati Gri Bulut'u sentor saldırısından koru.",
     ["Progress"]="",
     ["Completion"]="Yardımınız için teşekkürler, YOUR_NAME. Sen olmasan onları durduramazdım.",
     ["minlevel"]="0",
     ["questlevel"]="0",
-    }, -- end Kanati Greycloud'u Koruyun
+    }, -- end Kanati Gribulut(Kanati Greycloud)'u Koruyun
 
     -- Orahil'in Küresi Bilgisi
     ["4967"] = {
@@ -28516,7 +28516,7 @@ QuestTranslator_QuestData = {
     -- Windhorn Tribe -> Rüzgârboynuzu Kabilesi, Windhorn Canyon -> Rüzgârboynuzu Kanyonu, Grimtotem -> Zalimtotem.
     -- Sagh's Refuge -> Sagh Sığınağı, Thousand Needles -> Bin İğne.
     ["Title"]="Rüzgârboynuzu Kabilesinin Yadigarları",
-    ["Description"]="Hayatımın büyük bir kısmını Rüzgârboynuzu Kabilesi (Windhorn Tribe) ile geçirdim ve onların geleneklerine saygı duyup değer vermeye başladım. Rüzgârboynuzu Kanyonu'nun (Windhorn Canyon) Zalimtotem (Grimtotem) tarafından yağmalanmasıyla, Rüzgârboynuzu'nun tarihinin ve kültürünün belirsizliğe gömülmesinden korkuyorum. Baskın sırasında Rüzgârboynuzu Kanyonu'ndan kaçarken aklımdaki tek şey hayatta kalmaktı. Şimdi şehirde duran o değerli yadigarlardan hiçbirini güvenli bir yere getirmediğim için pişmanım. Hepsinin yok edilmesi ya da zaman içinde kaybolması an meselesi. Senden Rüzgârboynuzu Kanyonu'na göğüs germeni istiyorum. İçeride bulabileceğin tüm antikaları kurtar, onları bana getir ve ödüllendirileceksin.",
+    ["Description"]="Hayatımın büyük bir kısmını Rüzgârboynuzu Kabilesi (Windhorn Tribe) ile geçirdim ve onların geleneklerine saygı duyup değer vermeye başladım. Rüzgârboynuzu Kanyonu'nun (Windhorn Canyon) Zalimtotem (Grimtotem) tarafından yağmalanmasıyla, Rüzgârboynuzu'nun tarihinin ve kültürünün belirsizliğe gömülmesinden korkuyorum. NEW_LINEBaskın sırasında Rüzgârboynuzu Kanyonu'ndan kaçarken aklımdaki tek şey hayatta kalmaktı. Şimdi şehirde duran o değerli yadigarlardan hiçbirini güvenli bir yere getirmediğim için pişmanım. Hepsinin yok edilmesi ya da zaman içinde kaybolması an meselesi. NEW_LINESenden Rüzgârboynuzu Kanyonu'na göğüs germeni istiyorum. İçeride bulabileceğin tüm antikaları kurtar, onları bana getir ve ödüllendirileceksin.",
     ["Objectives"]="Rüzgârboynuzu Kanyonu'na seyahat et ve Bin İğne'deki (Thousand Needles) Sagh Sığınağı'nda (Sagh's Refuge) bulunan Sagh için 8 adet Rüzgârboynuzu Yadigarı kurtar.",
     ["Progress"]="Dikkatli yürü, Zalimtotem Rüzgârboynuzu Kanyonu'nu tahkim etti ve kendi yerleri olarak ilan etti. Büyük, dik uçurumlar savunma için mükemmel bir sığınak sağlıyor. Yardım etmek istiyorsan yanına müttefikler getirmeni tavsiye ederim.",
     ["Completion"]="Gençliğimin tamamını bu tür yadigarlarla çevrili olarak geçirdim. Rüzgârboynuzu'nun işçiliği kesinlikle mükemmeldir. Senin yardımın olmasaydı, bu tarih zaman içinde kaybolup gidecekti. Bugün yaptığın her şey için sana teşekkür ederim.",
@@ -30704,7 +30704,7 @@ QuestTranslator_QuestData = {
     ["40146"] = {
     -- Loruk Foreststrider -> Loruk Ormanyürüyen (Forest + Strider). Furbolg ve Infernaller kalmıştır.
     ["Title"]="Feran'ın Raporu",
-    ["Description"]="Loruk, ona iletmek üzere olduğum haberlerden hoşlanmayabilir. Bu, deliliğin ve kaosun haberidir. Gizli koruyu incelediğimde, infernallerden kalan krater izleri ve yozlaşmayla öfkeden çılgına dönmüş furbolglar buldum. Görünüşe göre elfin druidleri derinlerde pusuya yatan her neyse onu durduramamış ve ben de daha fazlasını öğrenmek için hayatımı riske atmadım. İçerideki her neyse, kesinlikle ormanın  köklerini yozlaştıracak kadar güçlü. Bu raporu Loruk'a götür. Bulgularımın tüm detaylarını barındırıyor.",
+    ["Description"]="Loruk, ona iletmek üzere olduğum haberlerden hoşlanmayabilir. Bu, deliliğin ve kaosun haberidir. Gizli koruyu incelediğimde, infernallerden kalan krater izleri ve yozlaşmayla öfkeden çılgına dönmüş furbolglar buldum. NEW_LINEGörünüşe göre elfin druidleri derinlerde pusuya yatan her neyse onu durduramamış ve ben de daha fazlasını öğrenmek için hayatımı riske atmadım. İçerideki her neyse, kesinlikle ormanın  köklerini yozlaştıracak kadar güçlü. Bu raporu Loruk'a götür. Bulgularımın tüm detaylarını barındırıyor.",
     ["Objectives"]="Feran'ın Raporu'nu Loruk Ormanyürüyen'e (Loruk Foreststrider) ulaştır.",
     ["Progress"]="Demek şüphelerim doğruydu?",
     ["Completion"]="Söylentiler doğruymuş. Bu yerin  köklerini çarpıtan kötü bir şey var ve eğer durdurulmazsa, durdurulamaz bir güç haline gelebilir.",
@@ -31516,10 +31516,10 @@ QuestTranslator_QuestData = {
     -- Brolan Windhorn -> Brolan Rüzgârboynuzu, Sagh's Refuge -> Sagh Sığınağı, Thousand Needles -> Bin İğne.
     ["41967"] = {
     ["Title"]="Hayatta Kalma İhtiyacı",
-    ["Description"]="Kabilemiz bir zamanlar Kalimdor'un yıkımlarından korunmak için Rüzgârboynuzu Kanyonu'nun (Windhorn Canyon) güvenliğine sığınmıştı. Artık oradan sürüldüğümüz için etrafta pusuya yatan tehlikelere maruz kalmış durumdayız. Senden buralardaki yaban hayatı konusunda yardım istemeliyim. Eğer Rüzgârboynuzu kabilesi (Windhorn tribe) hayatta kalacaksa, etrafta sinsice dolananları azaltmamız gerekiyor. Daha spesifik olmak gerekirse, geceler soğuduğunda pusuda bekleyen buralardaki Dağ Aslanları ve Sırtlanları kastediyorum. Onları katlet ve işin bittiğinde geri dön.",
+    ["Description"]="Kabilemiz bir zamanlar Kalimdor'un yıkımlarından korunmak için Rüzgârboynuzu Kanyonu'nun (Windhorn Canyon) güvenliğine sığınmıştı. Artık oradan sürüldüğümüz için etrafta pusuya yatan tehlikelere maruz kalmış durumdayız. NEW_LINESenden buralardaki yaban hayatı konusunda yardım istemeliyim. Eğer Rüzgârboynuzu kabilesi (Windhorn tribe) hayatta kalacaksa, etrafta sinsice dolananları azaltmamız gerekiyor. Daha spesifik olmak gerekirse, geceler soğuduğunda pusuda bekleyen buralardaki Dağ Aslanları ve Sırtlanları kastediyorum. Onları katlet ve işin bittiğinde geri dön.",
     ["Objectives"]="Bin İğne'deki (Thousand Needles) Sagh Sığınağı'nda (Sagh's Refuge) bulunan Brolan Rüzgârboynuzu (Brolan Windhorn) için 6 İğneler Dağ Aslanı (Needles Cougars) ve 8 Musallatpost Sırtlanı (Pesterhide Hyena) katlet.",
     ["Progress"]="Sayılarımız zaten azaldı, zaten kuşatılmış olan soyumuzdan bir kişinin daha zamansız bir ölüme sürüklenmemesini sağlamalıyım.",
-    ["Completion"]="<Brolan Rüzgârboynuzu derin bir rahatlama iç çeker.> Beni büyük bir kargaşadan kurtardın, artık daha huzurlu uyuyabileceğimi biliyorum. Bugün Rüzgârboynuzu'na büyük bir hizmette bulundun ve sana minnettarlığımızın bir nişanesini sunuyorum, yabancı.",
+    ["Completion"]="<Brolan Rüzgârboynuzu derin bir rahatlama iç çeker.> NEW_LINEBeni büyük bir kargaşadan kurtardın, artık daha huzurlu uyuyabileceğimi biliyorum. Bugün Rüzgârboynuzu'na büyük bir hizmette bulundun ve sana minnettarlığımızın bir nişanesini sunuyorum, yabancı.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end The Need to Survive
@@ -35412,8 +35412,8 @@ QuestTranslator_QuestData = {
     -- Splintertree Post = Splintertree Karakolu, Crescent Grove -> Hilal Korusu (Crescent + Grove). Loruk kalmıştır.
     ["40145"] = {
     ["Title"]="Korunun Gizemleri",
-    ["Description"]="Bölgedeki bazı druidlerden (druids), saklı kalmış ve yozlaşmış (corrupted) bir elf korusuna (elvish grove) dair söylentiler duydum. Farz edelim ki böyle bir karanlık pusuda bekleyip rahatsız edilmeden kalabiliyor; bu durumda ormanın ve doğanın  kendisi için korkunç şeyler anlamına gelebilir.\n\nYakınlarda böyle bir kargaşayı kontrol etmiş olan bir gözcüm var. Külvadi (Külvadi) içindeki yozlaşmayı ortadan kaldırmaya kaynak ayırmadan önce onun raporunu almak istiyorum. Onu hemen güneybatıdaki yolun aşağısında, küçük bir kampta bulabilirsin. Feran Strongwind adıyla bilinir ve bildiklerini sana anlatacaktır.",
-    ["Objectives"]="Splintertree Karakolu'nun (Splintertree Post) dışındaki Feran Strongwind ile konuş.",
+    ["Description"]="Bölgedeki bazı druidlerden, saklı kalmış ve yozlaşmış bir elf korusuna dair söylentiler duydum. Farz edelim ki böyle bir karanlık pusuda bekleyip rahatsız edilmeden kalabiliyor; bu durumda ormanın ve doğanın  kendisi için korkunç şeyler anlamına gelebilir.\n\nYakınlarda böyle bir kargaşayı kontrol etmiş olan bir gözcüm var. Külvadi içindeki yozlaşmayı ortadan kaldırmaya kaynak ayırmadan önce onun raporunu almak istiyorum. Onu hemen güneybatıdaki yolun aşağısında, küçük bir kampta bulabilirsin. Feran Strongwind adıyla bilinir ve bildiklerini sana anlatacaktır.",
+    ["Objectives"]="Splintertree Karakolu'nun dışındaki Feran Strongwind ile konuş.",
     ["Progress"]="Evet? Benden istediğin bir şey var mı?",
     ["Completion"]="Seni Loruk gönderdi. Hilal Korusu (Crescent Grove) hakkında haberler duymak istediğini varsayıyorum.",
     ["minlevel"]="0",
@@ -38435,8 +38435,8 @@ QuestTranslator_QuestData = {
     -- Band -> Grup / Ekip. Evil inside -> İçerideki kötülük.
     ["40147"] = {
     ["Title"]="Kötülüğün Kökünü Kazımak",
-    ["Description"]="Bu rapor tüyler ürpertici. Hilal Korusu (Crescent Grove) içinde bir şeyler dönüyor ve buna bir son verilmeli. Eğer yozlaşmayı (corruption) bitirmezsek, Mulgore (Mulgore) kadar uzaklara ve ötesine yayılabilir. Druidler (druids) olarak doğanın (nature)  kendisinin yüksek çıkarı için üzerimize düşeni yapmalıyız. Senden Hilal Korusu'nun en derinlerine inmeni istemeliyim. Onu güneybatıda, Mystral Gölü'nün (Mystral Lake) yakınında bulabilirsin. Mağara girişi şelalenin (waterfall) hemen üzerindedir. Yukarı çıkan bir patika (pathway) olmalı. Seninle seyahat edecek kadar kahraman olanlardan bir grup (band) bulmanı tavsiye ederim. Önümüzde neyin yattığı kestirilemez.",
-    ["Objectives"]="Hilal Korusu'na (Crescent Grove) atıl ve içerideki kötülüğün (evil inside) kökünü kazı.",
+    ["Description"]="Bu rapor tüyler ürpertici. Hilal Korusu (Crescent Grove) içinde bir şeyler dönüyor ve buna bir son verilmeli. Eğer yozlaşmayı bitirmezsek, Mulgore kadar uzaklara ve ötesine yayılabilir. Druidler olarak doğanın kendisinin yüksek çıkarı için üzerimize düşeni yapmalıyız. NEW_LINESenden Hilal Korusu'nun en derinlerine inmeni istemeliyim. Onu güneybatıda, Mystral Gölü'nün yakınında bulabilirsin. Mağara girişi şelalenin hemen üzerindedir. Yukarı çıkan bir patika olmalı. Seninle seyahat edecek kadar kahraman olanlardan bir grup bulmanı tavsiye ederim. Önümüzde neyin yattığı kestirilemez.",
+    ["Objectives"]="Hilal Korusu'na (Crescent Grove) atıl ve içerideki kötülüğün kökünü kazı.",
     ["Progress"]="Bedeli ne olursa olsun kötülüğün kökünü kazımalıyız.",
     ["Completion"]="Bu gerçekten kutlanması gereken bir başarı. Hilal Korusu (Crescent Grove) içinde yaptıkların için lütfen bunlardan birini al. Gelecekteki çabalarında sana iyi yardımcı olsunlar.",
     ["minlevel"]="0",

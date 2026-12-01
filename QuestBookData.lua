@@ -1495,4 +1495,12 @@ QuestTranslator_BookData = {
 		["Title"] = "Yarasaderisi Mektup",
 		["Text"] = "\nYOUR_NAME, yeni bir aceminin avcılık sanatına tutku duyduğunu duymak benim için bir zevkti.\n\nHayattayken kendimizi cüceler ya da yüksek elfler kadar büyük nişancılar olarak görmemiş olsak da, yaban hayata duyduğumuz sevgiden gurur duyardık. Hayvanlarla dostluk kurarak onları uzun ve sadık birer yoldaş yapmak, rüzgarın her esintisinde doğanın ritmini ve çağrısını hissetmek, nehrin her iniltisi hayatımıza en büyük neşeyi getiren şeydi.\n\nDoğaya uyum sağlamak en büyük ve en soylu hedeflerimizden biriydi; yine de huzursuz bir ölümden sonra ne geleceğini deneyimledikçe artık doğaya uyum sağlayamıyoruz, görünüşe göre doğanın kendisinin bize uyum sağlaması gerekecek. Benimle mezarlıkta buluş; geçmiş deneyimlerimi, hayatta kalman ve Lich King'e karşı intikamını alman için birkaç püf noktayı sana orada öğreteceğim.\n\nBanshee Kraliçesi için, Terk Edilmişler için."
 	},
+	["Feran's Report"] = {
+		["Title"] = "Feran'ın Raporu",
+		["Text"] = "\nLoruk Ormangezenine,\n\nŞüphelerin doğruymuş gibi görünüyor, havanın tam içinde korkunç bir şeyler gizleniyor sanki. Bir zamanlar çok dost canlısı görünen Furbolg'lar kötüye dönüştü ve görüldükleri anda düşmanca davranıyorlar.\n\nToprağın kendisi solmaya ve yok olmaya başlıyor. Büyük kraterler araziyi kaplamış durumda ve yaban hayatının çoğu Furbolg'larınkine benzer bir cinnete kapılmış gibi görünüyor. Sözde buranın koruyucusu olan kişiyi göremedim, çünkü bölge tek başına seyahat etmek için fazla tehlikeli.\n\nBurada korkunç bir şey oldu ve bir şeyler yapılmalı."
+	},
+	["Urgent Message"] = {
+		["Title"] = "Acil Mesaj",
+		["Text"] = "\nUçurumgözcüsü Uzunboynuz'a Acil Mesaj\n\nE'thok Kampı'ndan kalabalık bir Sentor birliği ikmal kervanlarımızdan birine baskın düzenledi. Tüm ikmal malzemeleriyle birlikte kervanın tüm üyeleri de hayatını kaybetti. Bu, Sentorlar tarafından yapılmış cüretkar ve eşi benzeri görülmemiş bir saldırıydı ve korkarım ki gerisi de gelebilir."
+	},
 }
