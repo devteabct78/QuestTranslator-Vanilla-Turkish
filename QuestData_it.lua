@@ -238,16 +238,16 @@ QuestTranslator_QuestData = {
     ["questlevel"]="0",
     }, -- end Shadumbra'nın Kafası
 
-    -- Simmer Down Şimdi
+    -- Stonetalon Duraksaması
     ["25"] = {
-    ["Title"]="Simmer Down Şimdi",
-    ["Description"]="Bunu görmeliydin, YOUR_CLASS!NEW_LINEElfler Silverwind'in geçilmez olduğunu düşünüyorlardı. Ağır savunması ve su elementallerinden oluşan ordularıyla neredeyse haklıydılar.NEW_LINENeredeyse.NEW_LINEBüyücülerimizden biri, diğerlerini kaotik bir öfkeye sürüklemek için tasarlanmış sapkın bir elemental çağırmayı başardı.NEW_LINEAhh, yüzlerindeki bakışlar!NEW_LINE<Tarkan gülüyor.>NEW_LINENe yazık ki, onu çağıran büyücü savaşta düştü. Şimdi yarattığımızı indirecek birine ihtiyacım var.",
-    ["Objectives"]="Silverwind Sığınağı'ndaki Kaptan Tarkan, Mystral Gölü'nde Tideress ve 12 Befouled Su Elementalini yenmeni istiyor.",
-    ["Progress"]="",
-    ["Completion"]="Aferin, YOUR_CLASS.NEW_LINEDers kitabı niteliğindeki bir saldırı için uygun bir son.",
-    ["minlevel"]="0",
-    ["questlevel"]="0",
-    }, -- end Simmer Down Şimdi
+        ["Title"]="Stonetalon Duraksaması",
+        ["Description"]="İşe yarar biri olmak istiyorsan, neden Talondeep Yolu yakınındaki durumla ilgilenmiyorsun?NEW_LINEAshenvale ile Stonetalon arasındaki nakliyeler, gölün canlanıp yaklaşan her şeye... yani yoldaki herkese saldırması yüzünden durma noktasına geldi. Oradaki su elementallerine çekiç indirmekten daha da yararlı olacak şey, Mystral Gölü'ndeki gözetleme çardağını keşfedecek biridir - yakındaki İttifak karakoluna net bir bakış açısı olan çardak.NEW_LINEİşe yarar olmaya hazır mısın?",
+        ["Objectives"]="Talondeep Yolu'nun tam doğusunda ve Splintertree Karakolu'nun güneybatısında yer alan Mystral Gölü'ndeki 12 Kirletilmiş Su Elementali'ni bertaraf edin.NEW_LİNEMystral Gölü'ndeki yakındaki İttifak karakoluna bakan gözetleme çardağını keşfedin.NEW_LİNEAshenvale'deki Splintertree Karakolu'nda bulunan Mastok Wrilehiss'e dönün.",
+        ["Progress"]="Döndün mü bile? Dışarıda durum nasıl - senin sayende hepsi temizlendi mi?",
+        ["Completion"]="Evet, birinin dışarıdaki gölü Barrens'taki bir toz hortumu gibi tarumar ettiğini duydum. Söylenenlere bakılırsa, İttifak dostlarımızı gözaltında tutmak için orada olası bir gözlem alanı bile kurabiliriz. Tabii bunu gizli tutmayı başarabilirsek...NEW_LİNEGörünüşe göre en nihayetinde epey işe yaradın; burası ile Stonetalon arasındaki nakliyeler artık daha rahat bir zaman geçirecektir. Bunu al - bunu hak ettin.",
+        ["minlevel"]="0",
+        ["questlevel"]="0",
+    }, -- end Stonetalon Duraksaması
 
     -- Öğrenilecek Bir Ders
     ["26"] = {
@@ -1885,16 +1885,16 @@ QuestTranslator_QuestData = {
     ["questlevel"]="0",
     }, -- end Kırmızı İpek Bandanalar
 
-    -- Kaya ile Devedikeni Arasında
+    -- Bir Kaya ile Bir Deve-Dikeni-Kürkü Arasında
     ["216"] = {
-    ["Title"]="Kaya ile Devedikeni Arasında",
-    ["Description"]="Thistlefur furbolgları genişlememizi tehdit ediyor!  Batımızdaki Thistlefur Köyü, burası ile Splintertree Karakolu arasındaki yolu kapatıyor. Astranaar köyünün etrafından dolanacak bir yol; o olmadan İttifak'a fazladan bir genişleme yolu vermiş oluruz.NEW_LINEN, bir genişleme yolu boşluğuna izin vermemeliyiz!NEW_LINEThistlefur Köyü'ne gidin ve furbolgları seyreltin. Bu görev için size tazminat verilecektir, ancak daha da önemlisi Horde için görevinizi yapmış olacaksınız!",
-    ["Objectives"]="Hellscream's Watch'tan Karang Amakkar, Thistlefur Köyü'ndeki 15 Thistlefur furbolgunu öldürmeni istiyor.",
-    ["Progress"]="Thistlefur'a karşı savaştınız mı?  Üslerimiz arasında açık bir yol olması, Külvadi'in tamamını ele geçirme şansımızı önemli ölçüde artıracaktır.",
-    ["Completion"]="",
+    ["Title"]="Bir Kaya ile Bir Deve-Dikeni-Kürkü Arasında",
+    ["Description"]="Deve-Dikeni-Kürkü furbolgları genişlememizi tehdit ediyor! Doğu tarafımızdaki Deve-Dikeni-Kürkü Köyü, buradaki bizler ile Splintertree Karakolu arasındaki yolu tıkıyor. Bu yol Astranaar köyünü etrafından dolaşmamızı sağlayan bir yol; bu yol olmadan İttifak'a fazladan bir genişleme yolu vermiş oluyoruz.NEW_LINE<name>, böyle bir genişleme yolu açığına... izin veremeyiz!NEW_LINEDeve-Dikeni-Kürkü Köyü'ne git ve furbolgların sayısını azalt. Bu görev için sana bir tazminat verilecek, ama daha da önemlisi Güruh için görevini yapmış olacaksın!",
+    ["Objectives"]="12 Deve-Dikeni-Kürkü İntikamcısı ve 12 Deve-Dikeni-Kürkü Şamanı ortadan kaldırın; çoğu Zoram Kumsalı'nın doğusundaki Deve-Dikeni-Kürkü Köyü'nde bulunur. Tamamlandığında Ashenvale'deki Zoram'gar Karakolu'nda bulunan Karang Amakkar'a dönün.",
+    ["Progress"]="Savaşı Deve-Dikeni-Kürkü'ne taşıdın mı? Üslerimiz arasında açık bir yol olduğunda, tüm Ashenvale'i ele geçirme şansımız katlanarak artar.",
+    ["Completion"]="Aferin <class>, aferin! Furbolgları seyreltmek için birlik göndermeye devam edeceğim, ama en azından İttifak bulaşmalarından uzak kalacak farklı bir yola güvenebileceğim. Güruh'un Ashenvale fethi artık tam gaz devam ediyor!NEW_LINEBugün ödemeni hak ettin kahraman. Seni selamlıyorum!",
     ["minlevel"]="0",
     ["questlevel"]="0",
-    }, -- end Kaya ile Devedikeni Arasında
+    }, -- end Bir Kaya ile Bir Deve-Dikeni-Kürkü Arasında
 
     -- Kral Topraklarını Savunurken
     ["217"] = {
@@ -7046,7 +7046,7 @@ QuestTranslator_QuestData = {
     ["842"] = {
     ["Title"]="Crossroads Zorunlu Askerlik",
     ["Description"]="<Kargal yeleğinden hırpalanmış bir işe alım mektubu çıkarıyor ve üzerine işaretini koyuyor. Ciddiyetle sana uzatır.>NEW_LINEİyi yavrum, müthiş bir varlık olduğunu kanıtladın. Kendini askere alınmış say. Crossroads'ta senin gibilere ihtiyacımız var, tabii oraya canlı varabilirsen. Buradan batıya giden yolu takip et, kavşağa vardığında güneye dön. Eğer yeni Horde'una gerçekten yardım etmek istiyorsan, Halga ile konuş ve bir sonraki kervanımıza katıl. Vardığında bu mektubu Sergra Darkthorn'a teslim et.",
-    ["Objectives"]="İmzalı işe alım mektubunuzu Kavşak'taki Sergra Darkthorn'a teslim edin. Henüz yapmadıysan, Far Watch Outpost'ta Halga Bloodeye ile konuşarak bir sonraki kafileyle oraya gidebilirsin.",
+    ["Objectives"]="İmzalı işe alım mektubunuzu Dörtyol'taki Sergra Darkthorn'a teslim edin. Henüz yapmadıysan, Far Watch Outpost'ta Halga Bloodeye ile konuşarak bir sonraki kafileyle oraya gidebilirsin.",
     ["Progress"]="Vay vay vay, burada neyimiz varmış? Kargal beni başka bir acemiye layık gördü mü?",
     ["Completion"]="Pekala, YOUR_NAME. Horde'un geçimini sağlamak mı istiyorsun? Burada yapacak çok şey var, o yüzden iyi dinle ve sana söyleneni yap.NEW_LINEGözlerinizdeki bakışı görüyorum, küstahlığa müsamaha göstereceğimi sanmayın. Thrall'ın kendisi Horde kadınlarının siz erkeklerle eşit olduğunu ilan etti. Bana en ufak bir saygısızlık yaparsanız, gerçek acıyı tadarsınız.",
     ["minlevel"]="0",
@@ -7164,7 +7164,7 @@ QuestTranslator_QuestData = {
     ["854"] = {
     ["Title"]="Kavşağa Yolculuk",
     ["Description"]="Gelişini öngörmüştüm, genç YOUR_CLASS. Belki de artık o kadar genç değilsindir.NEW_LINESanırım bu topraklarda daha derinlere inmenin vakti geldi. Kaderinde büyük şeyler olduğunu hissedebiliyorum.NEW_LINEAraman gereken yer Kavşak, çünkü orklarla hayatlarımız iç içe geçti ve yardıma ihtiyaçları var. Bu yoldan doğuya doğru devam et ve kuzeye, Kavşağa kadar takip et. Duvarlarının içinde Thork'u bul, Toprak Ana'nın onayını almıştır.",
-    ["Objectives"]="Barrens'teki Kavşak'ta Thork ile konuş.",
+    ["Objectives"]="Dörtyol'taki Dörtyol'daki Thork ile konuş.",
     ["Progress"]="",
     ["Completion"]="Thunder Bluff kadar uzaklardan daha fazla YOUR_RACE müttefikimizin bize yardıma geldiğini görmek güzel. Tekrar hoş geldiniz diyorum.",
     ["minlevel"]="0",
@@ -7206,8 +7206,8 @@ QuestTranslator_QuestData = {
     -- Sergra Darkthorn
     ["860"] = {
     ["Title"]="Sergra Darkthorn",
-    ["Description"]="Eğer avcının yolunda yürümek istiyorsanız, yolculuğunuz Barrens'a çıkar. Oradaki hayvanlar güçlü iradeli ve vahşidir. Orada avlanarak çok şey öğrenecek ve ruhunuz gelişecektir.NEW_LINESergra Darkthorn ile konuş. O senin Barrens'teki ilk rehberin olacak.NEW_LINESergra Kavşak'ta. Ona ulaşmak için Bloodhoof Köyü'nden doğuya, Çoraklığa doğru git, sonra yol çatallaşınca kuzeye dön. Yolculuğunuz sırasında dikkatli olun; Çoraklar hazırlıksız ve dikkatsiz olanlar için büyük tehlikeler barındırır.",
-    ["Objectives"]="Kavşak'ta Sergra Darkthorn ile konuş.",
+    ["Description"]="Eğer avcının yolunda yürümek istiyorsanız, yolculuğunuz Barrens'a çıkar. Oradaki hayvanlar güçlü iradeli ve vahşidir. Orada avlanarak çok şey öğrenecek ve ruhunuz gelişecektir.NEW_LINESergra Darkthorn ile konuş. O senin Barrens'teki ilk rehberin olacak.NEW_LINESergra Dörtyol'ta. Ona ulaşmak için Bloodhoof Köyü'nden doğuya, Çoraklığa doğru git, sonra yol çatallaşınca kuzeye dön. Yolculuğunuz sırasında dikkatli olun; Çoraklar hazırlıksız ve dikkatsiz olanlar için büyük tehlikeler barındırır.",
+    ["Objectives"]="Dörtyol'ta Sergra Darkthorn ile konuş.",
     ["Progress"]="",
     ["Completion"]="Barrens'ta avlanmak mı istiyorsun?NEW_LINEGözlerin hevesli ve genç. Bu toprakların kuru düzlüklerinde avının izini sürmekten henüz kısılmamışlar.NEW_LINEAma endişelenme. Bedenini ve zihnini güçlendireceğiz. Ve size avlanmanın avınızı bulup öldürmekten daha fazlası olduğunu öğreteceğiz.NEW_LINEKendinizi hazırlayın. Yolculuğunuz başlıyor. Şimdi.",
     ["minlevel"]="0",
@@ -7270,8 +7270,8 @@ QuestTranslator_QuestData = {
     -- Yumurta Avı
     ["868"] = {
     ["Title"]="Yumurta Avı",
-    ["Description"]="Hey, YOUR_NAME. Orgrimmar'daki efendilerim için ülkeyi gözetlemek ve olayları not almak üzere Kavşak'a gönderildim.NEW_LINEÇalışmalarımın bir konusu da güneyde, Devler Tarlası'nda bulunan böcek benzeri yaratıklar. Bu yaratıklar hakkında çok az şey biliyoruz, bu yüzden daha fazlasını keşfetmeye çalışıyorum. Normal bir hayvandan daha fazla zekâya sahip gibi görünüyorlar.NEW_LINEBu kazma pençesini al ve höyüklerinden yaratıkların yumurtalarından bazılarını topla, ama dikkatli ol: eğer uyarılırlarsa sana saldırırlar.",
-    ["Objectives"]="12 Silithid Yumurtası ve Kazma Pençesi'ni Kavşak'taki Korran'a getirin.",
+    ["Description"]="Hey, YOUR_NAME. Orgrimmar'daki efendilerim için ülkeyi gözetlemek ve olayları not almak üzere Dörtyol'a gönderildim.NEW_LINEÇalışmalarımın bir konusu da güneyde, Devler Tarlası'nda bulunan böcek benzeri yaratıklar. Bu yaratıklar hakkında çok az şey biliyoruz, bu yüzden daha fazlasını keşfetmeye çalışıyorum. Normal bir hayvandan daha fazla zekâya sahip gibi görünüyorlar.NEW_LINEBu kazma pençesini al ve höyüklerinden yaratıkların yumurtalarından bazılarını topla, ama dikkatli ol: eğer uyarılırlarsa sana saldırırlar.",
+    ["Objectives"]="12 Silithid Yumurtası ve Kazma Pençesi'ni Dörtyol'taki Korran'a getirin.",
     ["Progress"]="Bulduğun yumurtalara dikkat et, YOUR_NAME. Eğer kırılırlarsa, benim için iyi olmazlar.",
     ["Completion"]="Beni memnun ediyorsun, YOUR_NAME. Yumurtalar ve alet. Aferin sana.NEW_LINEVe ödülün için.",
     ["minlevel"]="0",
@@ -7364,7 +7364,7 @@ QuestTranslator_QuestData = {
     -- Durgun Vaha
     ["877"] = {
     ["Title"]="Durgun Vaha",
-    ["Description"]="Güneyde olanlar burada da olabilir mi? Unutulmuş Havuzlar'da bulduklarınıza bakılırsa, bu vahalar anahtar olabilir. Bir deney yapalım.NEW_LINEİşte, buradaki zirveden topladığım bu tohumları al. Ölü ve kısırdırlar, ama onları hemen altımızdaki Durgun Vahaya taşıyın. Eğer orada bir yarık varsa, tohumları içine yerleştirin... ve gözlemleyin. Bulgularınızı Kavşak'taki Tonga'ya bildirin.",
+    ["Description"]="Güneyde olanlar burada da olabilir mi? Unutulmuş Havuzlar'da bulduklarınıza bakılırsa, bu vahalar anahtar olabilir. Bir deney yapalım.NEW_LINEİşte, buradaki zirveden topladığım bu tohumları al. Ölü ve kısırdırlar, ama onları hemen altımızdaki Durgun Vahaya taşıyın. Eğer orada bir yarık varsa, tohumları içine yerleştirin... ve gözlemleyin. Bulgularınızı Dörtyol'taki Tonga'ya bildirin.",
     ["Objectives"]="Durgun Vaha'daki çatlakları araştırmak için kurutulmuş tohumları kullanın.",
     ["Progress"]="Durgun Vaha'ya gittiniz mi? Sularının altında bir çatlak var mıydı?",
     ["Completion"]="Bulduklarınız inanılmaz! Size verdiğim tohumlar kurumuş ve ölmüştü. Bu vahaların altında yatan her neyse, yoktan hayat yaratabilir!NEW_LINEBunu daha fazla incelemeliyiz.",
@@ -7462,8 +7462,8 @@ QuestTranslator_QuestData = {
     -- Barrens Vahaları
     ["886"] = {
     ["Title"]="Barrens Vahaları",
-    ["Description"]="Thunder Bluff'un druidleri Mulgore'un doğusundaki Barrens'e sızan garip bir güç hissediyor.NEW_LINETonga Runetotem bu gücün kaynağını keşfetmek için gönderildi, ancak yardıma ihtiyacı olacağından korkuyoruz.NEW_LINEBarrens'a git ve Tonga ile konuş. Kavşakta olacak. Oraya ulaşmak için Bloodhoof köyünden doğuya giden yolu kullanın. Barrens'e girin, sonra yol çatallandığında kuzeye dönün. Kuzeye devam edin ve Kavşağı bulacaksınız.NEW_LINEVe yoldan ayrılmayın, YOUR_NAME Çünkü Barrens sert bir topraktır.",
-    ["Objectives"]="Kavşakta Tonga Runetotem ile konuşun.",
+    ["Description"]="Thunder Bluff'un druidleri Mulgore'un doğusundaki Barrens'e sızan garip bir güç hissediyor.NEW_LINETonga Runetotem bu gücün kaynağını keşfetmek için gönderildi, ancak yardıma ihtiyacı olacağından korkuyoruz.NEW_LINEBarrens'a git ve Tonga ile konuş. Dörtyol'ta olacak. Oraya ulaşmak için Bloodhoof köyünden doğuya giden yolu kullanın. Barrens'e girin, sonra yol çatallandığında kuzeye dönün. Kuzeye devam edin ve Dörtyol'u bulacaksınız.NEW_LINEVe yoldan ayrılmayın, YOUR_NAME Çünkü Barrens sert bir topraktır.",
+    ["Objectives"]="Dörtyol'ta Tonga Runetotem ile konuşun.",
     ["Progress"]="",
     ["Completion"]="Thunder Bluff'taki kardeşlerim seni göndermekle akıllılık etmişler, genç YOUR_CLASS. Çünkü Barrens'ın gizemini tek başıma çözemem.NEW_LINESenin yardımınla sorularımıza cevap bulabileceğimizi umalım.",
     ["minlevel"]="0",
@@ -7665,8 +7665,8 @@ QuestTranslator_QuestData = {
     -- İçeriden Gelen İhanet
     ["906"] = {
     ["Title"]="İçeriden Gelen İhanet",
-    ["Description"]="Lok'un kafasını Kavşak'taki Thork'a götür, YOUR_RACE. <snort> Kabilemin başına gelenleri tek kelime etmeden bilmeli--ha, Mangletooth'un böyle şeylere yardım ettiğine inanmayacağından değil. Ama eminim ki böylesine büyük bir eylemi gerçekleştirdiğin için seni ödüllendirecektir. Bu kafeste kaldığım sürece seni Agamaggan'ın gücüyle kutsamaya devam edeceğim, YOUR_RACE. O zamana kadar, elveda.",
-    ["Objectives"]="Lok'un Kafatası'nı Barrens'teki Kavşak'ta Thork'a getir.",
+    ["Description"]="Lok'un kafasını Dörtyol'taki Thork'a götür, YOUR_RACE. <snort> Kabilemin başına gelenleri tek kelime etmeden bilmeli--ha, Mangletooth'un böyle şeylere yardım ettiğine inanmayacağından değil. Ama eminim ki böylesine büyük bir eylemi gerçekleştirdiğin için seni ödüllendirecektir. Bu kafeste kaldığım sürece seni Agamaggan'ın gücüyle kutsamaya devam edeceğim, YOUR_RACE. O zamana kadar, elveda.",
+    ["Objectives"]="Lok'un Kafatası'nı Barrens'teki Dörtyol'ta Thork'a getir.",
     ["Progress"]="Evet, ne istiyorsunuz?",
     ["Completion"]="Razormane liderini buldun ve onu kendin öldürdün, YOUR_NAME ? İnanılmaz.NEW_LINESöyleyecek sözüm yok ama bu teşekkürsüz olduğum anlamına gelmez. Crossroads halkı gücünüze saygı duysa iyi olur.NEW_LINEİtiraf etmeliyim ki, ikmal hatlarımıza yapılan bu baskınların liderinin başka bir quilboar olduğunu düşünmüştüm. Tekrar teşekkürler, YOUR_NAME.",
     ["minlevel"]="0",
@@ -7927,8 +7927,8 @@ QuestTranslator_QuestData = {
     -- Teldrassil'in Suları
     ["935"] = {
     ["Title"]="Dünyanın Tacı",
-    ["Description"]="Görevlerimiz şimdilik burada bitti. Bu suyun çok önemli olduğu ortaya çıktı ama aslında benim için değildi. Devam edin ve onu kavşaktaki Corithras'a geri götürün, eminim onu asıl hedefine ulaştırmanızı ister.",
-    ["Objectives"]="Dolu Kabı Darnassus'un önündeki kavşakta bulunan Corithras Moonrage'a getirin.",
+    ["Description"]="Görevlerimiz şimdilik burada bitti. Bu suyun çok önemli olduğu ortaya çıktı ama aslında benim için değildi. Devam edin ve onu Dörtyol'taki Corithras'a geri götürün, eminim onu asıl hedefine ulaştırmanızı ister.",
+    ["Objectives"]="Dolu Kabı Darnassus'un önündeki Dörtyol'ta bulunan Corithras Moonrage'a getirin.",
     ["Progress"]="Sizi tekrar görmek güzel. Tarindrella'nın görevinin senin yanındayken sorunsuz geçtiğini hissediyorum.",
     ["Completion"]="Bana bu kadar çabuk döndüğün için teşekkür ederim. Senden isteyeceğim son bir görev var. Yapalım mı?",
     ["minlevel"]="0",
@@ -9794,16 +9794,16 @@ QuestTranslator_QuestData = {
     ["questlevel"]="0",
     }, -- end Çoraklar
 
-    -- Melor Haber Gönderdi
+    -- Melor Haber Gönderiyor
     ["1130"] = {
-    ["Title"]="Melor Haber Gönderdi",
-    ["Description"]="",
-    ["Objectives"]="",
+    ["Title"]="Melor Haber Gönderiyor",
+    ["Description"]="<name>, Melor Taştoynak başardıklarını duydu ve önünde bir yol belirledi.NEW_LİNEEğer bu yolu tutmak istiyorsan, Thunder Bluff'a git ve Melor ile konuş. Onu Avcı Tepesi'nde bulacaksın.",
+    ["Objectives"]="Thunder Bluff'taki Melor Taştoynak ile konuşun.",
     ["Progress"]="",
-    ["Completion"]="",
+    ["Completion"]="Demek geldin, <name>. Peki, uzak diyarlara yolculuk etmeye hazır mısın?NEW_LİNEÖyleyse genç <class>, dinlemeye devam et...",
     ["minlevel"]="0",
     ["questlevel"]="0",
-    }, -- end Melor Haber Gönderdi
+    }, -- end Melor Haber Gönderiyor
 
     -- Steelsnap
     ["1131"] = {
@@ -9940,10 +9940,10 @@ QuestTranslator_QuestData = {
     -- Sürü Büyüyor
     ["1145"] = {
     ["Title"]="Sürü Büyüyor",
-    ["Description"]="Kavşak'tan geçen pek çok gezgin Devler Tarlası'ndan yumurta toplamama yardım etti ve pek çoğunun bu yaratıkların ne kadar ölümcül olduğuna dair hikâyeleri var. Böceklerin, efendilerimin ilk düşündüğünden çok daha büyük bir tehdit olduğunu düşünecek kadar çok şey duydum.NEW_LINEBelgrom Rockmaul ile buluşmak için Orgrimmar'a gidecek bir kuryeye ihtiyacım var. Bu basit bir iş değil ve bu görevi ciddiye alacak biri gitmeli.NEW_LINEBelgrom genellikle savaşçılar loncası evinin dışında bulunur.",
+    ["Description"]="Dörtyol'dan geçen pek çok gezgin Devler Tarlası'ndan yumurta toplamama yardım etti ve pek çoğunun bu yaratıkların ne kadar ölümcül olduğuna dair hikâyeleri var. Böceklerin, efendilerimin ilk düşündüğünden çok daha büyük bir tehdit olduğunu düşünecek kadar çok şey duydum.NEW_LINEBelgrom Rockmaul ile buluşmak için Orgrimmar'a gidecek bir kuryeye ihtiyacım var. Bu basit bir iş değil ve bu görevi ciddiye alacak biri gitmeli.NEW_LINEBelgrom genellikle savaşçılar loncası evinin dışında bulunur.",
     ["Objectives"]="Korran'ın Mühürlü Notu'nu Orgrimmar'daki Belgrom Rockmaul'a teslim et.",
     ["Progress"]="Seni kıskanıyorum, YOUR_CLASS. Bir süredir Orgrimmar duvarlarının dışında olan birinin bakışlarına sahipsin.NEW_LINEThrall'ın burada, şehirde yeteneklerime ihtiyacı olmasaydı ben de Savaş Şefi adına seyahat ederdim. Ama o bizi iyi yönetiyor ve ben de onun kararlarına güveniyorum - bana ihtiyacı olduğu sürece burada kalacağım.",
-    ["Completion"]="Korran'dan bir not. Bir süredir sadık bir hizmetkâr. Kavşak'taki görevinin nasıl gittiğini merak ediyordum.",
+    ["Completion"]="Korran'dan bir not. Bir süredir sadık bir hizmetkâr. Dörtyol'taki görevinin nasıl gittiğini merak ediyordum.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Sürü Büyüyor
@@ -23225,7 +23225,7 @@ QuestTranslator_QuestData = {
 -- A Profitable Acquisition
     ["40130"] = {
     ["Title"]="Kârlı Bir Edinim",
-    ["Description"]="Yo! Yetenekli birine benziyorsun! Cüceler geçenlerde zengin oldu! Yolun karşısındaki tesisin içine girmenin bir yolunu bulduklarında çok cazip bir teknolojiyle karşılaştılar. Bak, onlar tesisin savunmasının aktif hale gelmesiyle meşgulken ben bu küçük şeyi kapmayı başardım, ama elimdeki şey daha büyük bir bütünün eksik bir parçası! Oraya gir ve bana geri kalanını getir. Yardımınla ortak olacağız! Sana cömert bir... %40 pay veririm? Paha biçilemez bir teknolojiden bahsediyoruz, o yüzden endişelenme, bu yeterli! Oraya gir, bana birbirine uyan iki bacak, iki kol ve bir kafa bul. Bazı savunmalar var ama senin halledemeyeceğin bir şey değil!",
+    ["Description"]="Yo! Yetenekli birine benziyorsun! Cüceler geçenlerde zengin oldu! Yolun karşısındaki tesisin içine girmenin bir yolunu bulduklarında çok cazip bir teknolojiyle karşılaştılar. Bak, onlar tesisin savunmasının aktif hale gelmesiyle meşgulken ben bu küçük şeyi kapmayı başardım, ama elimdeki şey daha büyük bir bütünün eksik bir parçası! NEW_LINEOraya gir ve bana geri kalanını getir. Yardımınla ortak olacağız! NEW_LINESana cömert bir... %40 pay veririm? Paha biçilemez bir teknolojiden bahsediyoruz, o yüzden endişelenme, bu yeterli! Oraya gir, bana birbirine uyan iki bacak, iki kol ve bir kafa bul. Bazı savunmalar var ama senin halledemeyeceğin bir şey değil!",
     ["Objectives"]="Bael Modan Digsite alanından 2 Automaton bacağı, 2 Automaton kolu ve bir Automaton kafası toplayın.",
     ["Progress"]="Bulabildin mi? Eğer bulamadıysan acele et! Vakit nakittir.",
     ["Completion"]="Hah! Mükemmel! Şöyle yapalım, işte bir avans ödemesi. Yardımına tekrar ihtiyaç duyabilirim, o yüzden çalışmaya devam et! Şimdilik git başka şeylerle ilgilen. Benim kurcalamam gereken şeyler var!",
