@@ -1,6 +1,6 @@
 ﻿## Interface: 11200
 ## Title: QuestTranslator-Vanilla-Turkish for Vanilla Wow
-## Version: 1.0.20261126.2026
+## Version: 1.0.20261201.1748
 ## Notes: Görevleri türkçeleştiren addon
 ## Author: Fuat
 ## eMail: fuat.tatar@hotmail.com
