@@ -9995,7 +9995,7 @@ QuestTranslator_QuestData = {
     -- Dayanıklılık Testi
     ["1150"] = {
     ["Title"]="Dayanıklılık Testi",
-    ["Description"]="Daha önce yaptıklarınızın ışığında cesaretinizin sarsılmadığını görmekten memnuniyet duyuyorum. İnancınız sağlam olduğuna göre, vücudunuzu test etme zamanı geldi.NEW_LINEİlk olarak dayanıklılık testi. Freewind Karakolu'nun batısındaki Roguefeather İni'ne git. İnlerinin derinliklerine doğru ilerle ve yiyeceklerini yok et. O zamana kadar öfkelerini kışkırtmış olmalısın ve yeterince uzun süre hayatta kalabilirsen, Grenka Bloodscreech senin için gelecek - onu öldür ve testini tamamlamak için pençesini bana getir.",
+    ["Description"]="Daha önce yaptıklarınızın ışığında cesaretinizin sarsılmadığını görmekten memnuniyet duyuyorum. İnancınız sağlam olduğuna göre, vücudunuzu test etme zamanı geldi.NEW_LINEİlk olarak dayanıklılık testi. Serbestrüzgar Karakolu'nun batısındaki Roguefeather İni'ne git. İnlerinin derinliklerine doğru ilerle ve yiyeceklerini yok et. O zamana kadar öfkelerini kışkırtmış olmalısın ve yeterince uzun süre hayatta kalabilirsen, Grenka Bloodscreech senin için gelecek - onu öldür ve testini tamamlamak için pençesini bana getir.",
     ["Objectives"]="Grenka'nın Pençesi'ni Thousand Needles'taki Dorn Plainstalker'a getir.",
     ["Progress"]="Önünüzdeki zorluklara ruhen, bedenen ve zihnen hazır olmalısınız.NEW_LINEÇoğu zaman hazır olmadan acele ederiz. Hangi kabileye mensup olurlarsa olsunlar, gençlere karşı görevimin onları evlerinin kutsallığından ayrıldıktan sonra karşılaşabilecekleri tehlikelere karşı hazırlamak olduğunu düşünüyorum.",
     ["Completion"]="Grenka güçlüydü, trol standartlarına göre bile. Bugünkü başarınla gurur duymalısın.NEW_LINEİnanç sınavınız sırasında ruhunuzun gücünü gösterdiniz ve şimdi de Roguefeather harpilerini yenerek savaşta dayanıklılık gösterdiniz, ancak yeni bir sınavın zamanı geldi.",
@@ -10303,8 +10303,8 @@ QuestTranslator_QuestData = {
     -- Kutsal Alev
     ["1196"] = {
     ["Title"]="Kutsal Alev",
-    ["Description"]="Doldurduğunuz şişeyi Bin İğneli'nin güneydoğusundaki Freewind Karakolu'nda bulunan Rau Cliffrunner'a götürün. Bin İğneli'ye Barrens'in güney ucundaki Büyük Asansör'e binerek ulaşabilirsiniz.NEW_LINEBize daha fazla yardımcı olabilirsen hiç şaşırmam.",
-    ["Objectives"]="Doldurulmuş Yontulmuş Flakonu Freewind Karakolu'ndaki Rau Cliffrunner'a teslim edin.",
+    ["Description"]="Doldurduğunuz şişeyi Bin İğneli'nin güneydoğusundaki Serbestrüzgar Karakolu'nda bulunan Rau Cliffrunner'a götürün. Bin İğneli'ye Barrens'in güney ucundaki Büyük Asansör'e binerek ulaşabilirsiniz.NEW_LINEBize daha fazla yardımcı olabilirsen hiç şaşırmam.",
+    ["Objectives"]="Doldurulmuş Yontulmuş Flakonu Serbestrüzgar Karakolu'ndaki Rau Cliffrunner'a teslim edin.",
     ["Progress"]="Zangen tarafından gönderildiğini sanmıyorum, hm?",
     ["Completion"]="Hm, evet, bu su şişesi amaçlarımıza mükemmel bir şekilde hizmet edecek. Dryadlar ve sentorların ortak atalarından dolayı, ay kuyularının suyu sentor kalıntısını çevreleyen ebedi alevin korumasını aşmamızı sağlayacaktır.",
     ["minlevel"]="0",
@@ -10315,7 +10315,7 @@ QuestTranslator_QuestData = {
     ["1197"] = {
     ["Title"]="Kutsal Alev",
     ["Description"]="Getirdiğiniz suyu kullanarak, sentor kalıntısını tutan alevi geçici olarak söndürebilirsiniz. Ancak kalıcı olarak işe yaramayacaktır, bu yüzden bu konuda hızlı olmanız gerekecek.NEW_LINESentorların kalesi olan Splithoof Kayalığı'nı buranın kuzeyinde bulacaksın. Alev, kayalığın çok iyi korunan bir bölümü olan Splithoof Ambarı'nda tutuluyor.NEW_LINEYine de dikkatli ol, Galak sentorları burada çok sayıda ve onlar için bu kadar değerli bir şeyi teslim etmek konusunda oldukça isteksiz olacaklardır.",
-    ["Objectives"]="Freewind Karakolu'ndaki Rau Cliffrunner için Cloven Toynağı'nı al.",
+    ["Objectives"]="Serbestrüzgar Karakolu'ndaki Rau Cliffrunner için Cloven Toynağı'nı al.",
     ["Progress"]="Ellerimi Cloven Hoof'un üzerine koymak için sabırsızlanıyorum. Henüz almadın mı?",
     ["Completion"]="Toynak'tan yayılan garip bir enerji hissediyorum. Bu enerjiyi inceleyerek sentor hakkında şaşırtıcı yeni bilgiler keşfedeceğimizden hiç şüphem yok.NEW_LINETeşekkürler, YOUR_NAME. Şimdi bana getirdiğin gizemleri çözmeye başlamalıyım.",
     ["minlevel"]="0",
@@ -16324,7 +16324,7 @@ QuestTranslator_QuestData = {
     -- Freewind Post'a mesaj
     ["4542"] = {
     ["Title"]="Freewind Post'a mesaj",
-    ["Description"]="Cesur gezgin, sentorlar bu bölgedeki saldırılarını artırdı. Freewind Karakolu bu yenilenen tacizden derhal haberdar olmalı! Güneydoğudaki Freewind Karakolu'nda Cliffwatcher Longhorn'u ara ve ona bu acil mesajı ver.NEW_LINEDikkatli olun, yakınlardaki Grimtotem Klanından uzak durun... Son zamanlarda bize karşı garip davranıyorlar.",
+    ["Description"]="Cesur gezgin, sentorlar bu bölgedeki saldırılarını artırdı. Serbestrüzgar Karakolu bu yenilenen tacizden derhal haberdar olmalı! Güneydoğudaki Serbestrüzgar Karakolu'nda Cliffwatcher Longhorn'u ara ve ona bu acil mesajı ver.NEW_LINEDikkatli olun, yakınlardaki Grimtotem Klanından uzak durun... Son zamanlarda bize karşı garip davranıyorlar.",
     ["Objectives"]="Acil Mesajı Freewind Post'taki Cliffwatcher Longhorn'a getirin.",
     ["Progress"]="Ne istiyorsun, YOUR_CLASS ? Benim için acil bir mesaj mı?.",
     ["Completion"]="Daha fazla kötü haber! Bu sentorlar çok ileri gittiler! İkmal karavanlarımdan birini basıp tüm grubu katlettiler. Bu bir rezalettir ve cezasız kalmayacaktır!",
@@ -16786,7 +16786,7 @@ QuestTranslator_QuestData = {
     -- Centaur'u Yatıştırın
     ["4841"] = {
     ["Title"]="Centaur'u Yatıştırın",
-    ["Description"]="YOUR_NAME Bu centaurları avlamanız için size yalvarıyorum. İntikamımızın gazabını hissedecekler. Freewind Karakolu'nun kuzeyindeki sentor kampına saldırın! Gazap elinizi yönlendirsin!",
+    ["Description"]="YOUR_NAME Bu centaurları avlamanız için size yalvarıyorum. İntikamımızın gazabını hissedecekler. Serbestrüzgar Karakolu'nun kuzeyindeki sentor kampına saldırın! Gazap elinizi yönlendirsin!",
     ["Objectives"]="12 Galak İzcisini, 10 Galak Çobanı ve 6 Galak Rüzgâr Kovalayıcısını öldürün ve ardından Freewind Post'taki Cliffwatcher Longhorn'a dönün.",
     ["Progress"]="Hadi ama YOUR_NAME Henüz kendi payına düşeni öldürmediğini biliyorum. Onları avla, ben de sana minnettarlığım için bir ödül vereyim.",
     ["Completion"]="Minnettarlığım için, bu senin için, YOUR_NAME.",
