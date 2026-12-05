@@ -19287,16 +19287,16 @@ QuestTranslator_QuestData = {
     ["questlevel"]="0",
     }, -- end Aku'Mai'nin Özü
 
-    -- Eski Tanrılara Bağlılık
+    -- Kadim Tanrılara Sadakat
     ["6564"] = {
-    ["Title"]="Eski Tanrılara Bağlılık",
-    ["Description"]="Buruşturulmuş notun üzerine kötü bir el yazısı karalanmış:NEW_LINE\\",
-    ["Objectives"]="Nemli Not'u Külvadi'deki Je'neu Sancrea'ya getirin.",
-    ["Progress"]="Evet, YOUR_NAME ? Neye ihtiyacın var? Naga'nın topladığı kristaller hakkında hala öğrenmem gereken çok şey var.",
-    ["Completion"]="Bu gerçekten de ilginç. Bunu dikkatime sunduğunuz için memnunum.NEW_LINEArtık sorunlarımız için bir ismimiz var. Lorgus Jett.",
-    ["minlevel"]="0",
-    ["questlevel"]="0",
-    }, -- end Eski Tanrılara Bağlılık
+        ["Title"]="Kadim Tanrılara Sadakat",
+        ["Description"]="Buruşturulmuş notun üzerine kargacık burgacık bir yazıyla şunlar yazılmış:NEW_LINE\"Evet, tüm rahibelere kristalleri bana getirmelerini söyle. Su elementali ruhları kristallerin içinde çok güçlü ve su büyücülerimize kendi çağırma ritüellerinde son derece yardımcı olacaklar.NEW_LINEKristallerin içindeki gücü kontrol ederek Aku'Mai'yi hoşnut edeceğiz. Bir gün Aku'Mai'yi tekrar aramıza getirecek kadar güce sahip olacağız ve dünya en büyük çağına geri dönecek! Kadim Tanrıların hüküm sürdüğü bir çağa!\"",
+        ["Objectives"]="Nemli Not'u Ashenvale'deki Je'neu Sancrea'ya götürün.",
+        ["Progress"]="Evet, YOUR_NAME? İhtiyacın olan şey nedir? Nagaların topladığı kristaller hakkında hâlâ öğrenmem gereken çok şey var.",
+        ["Completion"]="Bu gerçekten de ilgi çekici. Bunu dikkatime sunduğun için memnun oldum.NEW_LINESimdi başımızın belası için bir isme sahibiz... Lorgus Jett.",
+        ["minlevel"]="0",
+        ["questlevel"]="0",
+    }, -- end Kadim Tanrılara Sadakat
 
     -- Eski Tanrılara Bağlılık
     ["6565"] = {
