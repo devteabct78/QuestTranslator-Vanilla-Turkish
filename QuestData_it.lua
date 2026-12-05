@@ -23277,16 +23277,16 @@ QuestTranslator_QuestData = {
     ["questlevel"]="0",
     }, -- end A Rare Request
 
--- A Rat Among Them
+-- Aralarındaki Fare
     ["40643"] = {
-    ["Title"]="Aralarında Bir Sıçan",
-    ["Description"]="KABOOM! Oh, seni ürküttüysem kusura bakma ahbap. Ne var ne yok? BOMBA'yı görmeye geldin, değil mi? Adamım, sana söylüyorum, bu ufaklığın içinde güneşin gücü var! Gerçekten, Nash öyle söyledi ve Nash her zaman doğruyu söyler! Doğru şeylerden bahsetmişken. Fedailerden biri, Venture Co arasında bir kobold olduğunu ve onların Overseer'ı olduğunu söyledi. Bunu hayal edebiliyor musun? Bir kobold, Overseer. <Blammo çılgınca güler> Bunu kendi gözlerimle görmem gerekiyor ama bombanın başından ayrılamam! De bana, eğer gerçekse gidip o adamı öldürmez misin ve bana mumunu getirmez misin?",
-    ["Objectives"]="Vermintooth'un mumunu Stonetalon Mountains'taki Powder Town'da bulunan Fusemaster Blammo'ya geri getirin.",
-    ["Progress"]="Mumu alman gerekiyor!",
-    ["Completion"]="Onu aldın! Mumu aldın! Gerçekmiş. KABOOOOOOOM Bunun için üzgünüm, heyecanım da bu bomba kadar patlayıcı.",
-    ["minlevel"]="0",
-    ["questlevel"]="0",
-    }, -- end A Rat Among Them
+        ["Title"]="Aralarındaki Fare",
+        ["Description"]="KABUM!NEW_LINEAh, seni korkuttuğum için üzgünüm ahbap. Ne haber? BOMBA'yı görmeye geldin, değil mi? Adamım, sana söylüyorum, bu bücürün içinde güneşin gücü var! Harbi diyorum, Nash böyle söyledi ve Nash her zaman doğruyu söyler!NEW_LINEDoğru şeylerden bahsetmişken. Kabadayılardan biri Venture Co. arasında bir kobold olduğunu ve onların Gözetmeni olduğunu söyledi. Bunu hayal edebiliyor musun? Bir kobold, Gözetmen ha.NEW_LINE<Blammo sinir krizine girercesine kahkaha atar>NEW_LINEBunu kendi gözlerimle görmem lazım ama bombayı bırakamam! Desene, eğer gerçekse gidip o adamı öldürüp bana mumunu getirmez misin?",
+        ["Objectives"]="Vermintooth'un Mumu'nu Taşpençe Dağları'ndaki Barut Kasabası'nda bulunan Fitil-Ustası Blammo'ya geri götürün.",
+        ["Progress"]="Mumu almalısın!",
+        ["Completion"]="Aldın onu! Mumu aldın! O gerçekti.NEW_LINEKABUUUUUUUMNEW_LINEBunun için üzgünüm, heyecanım en az bu bomba kadar patlayıcı.",
+        ["minlevel"]="0",
+        ["questlevel"]="0",
+    }, -- end Aralarındaki Fare
 
 -- A Razor's Edge
     ["40659"] = {
@@ -29150,7 +29150,7 @@ QuestTranslator_QuestData = {
     -- Durotar Labor Union -> Durotar İşçi Sendikası, Stonetalon Mountains -> Taşpençe Dağları. 
     -- Nert Blastentom -> Nert Patlartoz, Venture Company -> Risk Ortaklığı. Powder Town -> Barut Kasabası. Galmo Tazzwrench -> Galmo Dişlianahtar.
     ["Title"]="Durotar İşçiliğinin Başlangıcı",
-    ["Description"]="Merhaba evlat, Durotar İşçi Sendikası'nın (Durotar Labor Union) burada, Taşpençe Dağları'nda (Stonetalon Mountains) başladığını biliyor muydun? Nert Patlartoz'un (Nert Blastentom)  kendisi Risk Ortaklığı (Venture Company) için çalışırdı, ta ki bırakıp gidene kadar. Bu iyi bir hikaye olsa da, Taşpençe'nin  kendisinin büyük bir Risk Ortaklığı faaliyeti yatağı haline geldiği gerçeğini değiştirmiyor. Hatta her şeyin başladığı o küçük vadide tam olarak ne olduğunu araştırmaya bile başladılar. Durotar İşçi Sendikası olarak izlerimizi elimizden geldiğince örtmeliyiz ve bu da hiçbir şeyi çözemediklerinden emin olmak için bazı paralı asker işleri gerektiriyor. Barut Kasabası'nın (Powder Town) hemen kuzeydoğusundaki Risk Kampı'na seyahat et. Barut Kasabası'ndan doğuya doğru çık ve oradaki dağların içinden geçen yolu bulana kadar kuzeye devam et. Oraya vardığında onları katlet, Risk Ortaklığı Kanıtlarını (Venture Company Evidence) ele geçir ve bana geri dön, basit.",
+    ["Description"]="Merhaba evlat, Durotar İşçi Sendikası'nın (Durotar Labor Union) burada, Taşpençe Dağları'nda (Stonetalon Mountains) başladığını biliyor muydun? Nert Patlartoz'un (Nert Blastentom)  kendisi Risk Ortaklığı (Venture Company) için çalışırdı, ta ki bırakıp gidene kadar. NEW_LINEBu iyi bir hikaye olsa da, Taşpençe'nin  kendisinin büyük bir Risk Ortaklığı faaliyeti yatağı haline geldiği gerçeğini değiştirmiyor. Hatta her şeyin başladığı o küçük vadide tam olarak ne olduğunu araştırmaya bile başladılar. Durotar İşçi Sendikası olarak izlerimizi elimizden geldiğince örtmeliyiz ve bu da hiçbir şeyi çözemediklerinden emin olmak için bazı paralı asker işleri gerektiriyor. Barut Kasabası'nın (Powder Town) hemen kuzeydoğusundaki Risk Kampı'na seyahat et. Barut Kasabası'ndan doğuya doğru çık ve oradaki dağların içinden geçen yolu bulana kadar kuzeye devam et. Oraya vardığında onları katlet, Risk Ortaklığı Kanıtlarını (Venture Company Evidence) ele geçir ve bana geri dön, basit.",
     ["Objectives"]="Barut Kasabası'nın kuzeydoğusundaki Risk Kampı'ndan Risk Ortaklığı Kanıtlarını ele geçir ve Taşpençe Dağları'ndaki Galmo Dişlianahtar'a (Galmo Tazzwrench) geri dön.",
     ["Progress"]="Ee, bir şeyler bulmada şansın yaver gitti mi?",
     ["Completion"]="Bak sen şuna. Görünüşe göre sonuçta bir şeyler bulmuşlar. Onu hemen ellerinden kapmış olmamız iyi bir şey. Görev için iyi iş çıkardın paralı asker, iyi çalışma için ödeme olarak biraz sikke al. Biz Durotar İşçi Sendikası üyeleri iyi yapılan bir işin parasını veririz.",
@@ -31683,7 +31683,7 @@ QuestTranslator_QuestData = {
     -- Head Technician Klazfit -> Baş Teknisyen Klazfit, Powder Town -> Barut Kasabası, Stonetalon Mountains -> Taşpençe Dağları.
     -- Electrical Coils -> Elektrik Bobinleri. Undermine -> Altkazı kalmıştır.
     ["Title"]="Gnomelar Her Zaman Cüzamlıydı",
-    ["Description"]="Hey, nasıl gidiyor ahbap? İş için burada olduğundan kesinlikle eminim ama bir amatörü gördüğüm an kokusunu alırım. İçimdeki ses bana senin beyninden çok kasının olduğunu söylüyor ve senin için mükemmel bir anlaşmam var dostum. O yüzden iyi dinle. Söylentilere göre o güzelim eski gnome şehri yeşille patlatılmış ve bunu yapan biz goblinler bile değilmişiz, düşünebiliyor musun? Aptallar bize intiharcı derdi ama gidip bunu kendileri yaptılar. Şimdi kendilerine cüzamlı gnomelar (leper gnomes) diyorlar, bana kalırsa her zaman cüzamlıydılar zaten. Daha da komik olanı, şimdi Risk Şirketi (Girişim Şti.(Venture Co.)) tarafından işe alınmış durumdalar! Altkazı (Undermine) artık eskisi gibi değil galiba. Uzun lafın kısası, git o aptallara üstün yeşilin kim olduğunu göster ve bana şu bobinleri geri getir. Duydun mu? Bobinleri. B-O-B-İ-N-L-E-R-İ.",
+    ["Description"]="Hey, nasıl gidiyor ahbap? NEW_LINEİş için burada olduğundan kesinlikle eminim ama bir amatörü gördüğüm an kokusunu alırım. İçimdeki ses bana senin beyninden çok kasının olduğunu söylüyor ve senin için mükemmel bir anlaşmam var dostum. NEW_LINEO yüzden iyi dinle. NEW_LINESöylentilere göre o güzelim eski gnome şehri yeşille patlatılmış ve bunu yapan biz goblinler bile değilmişiz, düşünebiliyor musun? Aptallar bize intiharcı derdi ama gidip bunu kendileri yaptılar. Şimdi kendilerine cüzamlı gnomelar diyorlar, bana kalırsa her zaman cüzamlıydılar zaten. NEW_LINEDaha da komik olanı, şimdi Girişim Şti.(Venture Co.)tarafından işe alınmış durumdalar! Altkazı (Undermine) artık eskisi gibi değil galiba. NEW_LINEUzun lafın kısası, git o aptallara üstün yeşilin kim olduğunu göster ve bana şu bobinleri geri getir. Duydun mu? Bobinleri. B-O-B-İ-N-L-E-R-İ.",
     ["Objectives"]="Taşpençe Dağları'ndaki (Stonetalon Mountains) Barut Kasabası'nda (Powder Town) bulunan Baş Teknisyen Klazfit'e 10 Elektrik Bobini (Electrical Coils) getir.",
     ["Progress"]="Senin için çok mu zor oldu, ahbap?",
     ["Completion"]="Bunu başarabileceğini hiç düşünmezdim çocuk. Amma velakin, bu birinin sakatatı mı? Öf, amatörlerle çalışmak işte. Sikkeyi al ve gözümün önünden kaybol.",
@@ -35814,10 +35814,10 @@ QuestTranslator_QuestData = {
     -- Dagger -> Hançer. Maggots -> Kurtçuklar.
     ["40639"] = {
     ["Title"]="İşe Yaramaz Değil!",
-    ["Description"]='Selam çocuk, gerçek bir iş yapmaya hazır mısın? Benim gözetimim altında olacaksın; yerinde olsam ceplerimin (pockets) ne kadar büyük olduğu konusunda endişelenirdim, çünkü eğer yeterince iyi bir iş çıkarıyorsan onları doldurmak üzereyim. Geçmiş hikaye zamanı (backstory time). Bendenizden bir not; çoğu zaman söylemek üzere olduğum şeyler dinleyici için cümle başına bir vergi (tax) gerektirir, ancak  Nert\'ten geldiğin için bunu, eh, görmezden gelmeye razıyım. Her neyse, nerede kalmıştım, ah evet. Kendi dönemimde Undermine\'da büyük bir adamdım; kendi amaçlarım uğruna aldatmayacağım, yalan söylemeyeceğim, öldürmeyeceğim veya çalmayacağım hiç kimse, bak hiç kimse yoktu! <Nash ellerini ovuşturur ve tenin ürpermeye başlarken kendi kendine sessizce kıkırdar.> Yok canım, endişelenme çocuk, o günler geride kaldı. Demek istediğim, ben ve Girişim Şti.(Venture Co.)\'nun bir geçmişi var ve özellikle de petrol sahalarını denetlemesi için gönderdikleri bu aptalla. Git şu aptallardan birkaçını patakla ve onlar hakkında herhangi bir bilgi (info) bulup bulamayacağına bak.',
+    ["Description"]='Selam çocuk, gerçek bir iş yapmaya hazır mısın? NEW_LINEBenim gözetimim altında olacaksın; yerinde olsam ceplerimin ne kadar büyük olduğu konusunda endişelenirdim, çünkü eğer yeterince iyi bir iş çıkarıyorsan onları doldurmak üzereyim. NEW_LINEGeçmiş hikaye zamanı. Bendenizden bir not; çoğu zaman söylemek üzere olduğum şeyler dinleyici için cümle başına bir vergi gerektirir, ancak  Nert\'ten geldiğin için bunu, eh, görmezden gelmeye razıyım. NEW_LINEHer neyse, nerede kalmıştım, ah evet. Kendi dönemimde Undermine\'da büyük bir adamdım; kendi amaçlarım uğruna aldatmayacağım, yalan söylemeyeceğim, öldürmeyeceğim veya çalmayacağım hiç kimse, bak hiç kimse yoktu! NEW_LINE<Nash ellerini ovuşturur ve tenin ürpermeye başlarken kendi kendine sessizce kıkırdar.> NEW_LINEYok canım, endişelenme çocuk, o günler geride kaldı. Demek istediğim, ben ve Girişim Şti.(Venture Co.)\'nin bir geçmişi var ve özellikle de petrol sahalarını denetlemesi için gönderdikleri bu aptalla. NEW_LINEGit şu aptallardan birkaçını patakla ve onlar hakkında herhangi bir bilgi bulup bulamayacağına bak.',
     ["Objectives"]="Karakum Petrol Sahaları (Blacksand Oil Fields) çevresinde bulunan Girişim Şti.(Venture Co.) Çalışanlarından bilgi topla ve bunu Taşpençe Dağları'ndaki (Stonetalon Mountains) Barut Kasabası'nda (Powder Town) bulunan Kıdemli Ustabaşı Nazz Firecracker'a ulaştır.",
-    ["Progress"]="Acele et ahbap, bu hançeri (dagger) bilemeyi bitirmemi istemezsin.",
-    ["Completion"]="İşe yaramaz, tekrar ediyorum: İŞE YARAMAZ DEĞİL. Bunu duyuyor musunuz sizi lanet olası kurtçuklar (maggots)? <Nazz bütün kasabanın duyması için bağırır.> TEKRAR SÖYLÜYORUM, İŞE YARAMAZ DEĞİL! SİZİN GRUBUN AKSİNE.",
+    ["Progress"]="Acele et ahbap, bu hançeri bilemeyi bitirmemi istemezsin.",
+    ["Completion"]="İşe yaramaz, tekrar ediyorum: İŞE YARAMAZ DEĞİL. Bunu duyuyor musunuz sizi lanet olası kurtçuklar ? <Nazz bütün kasabanın duyması için bağırır.> TEKRAR SÖYLÜYORUM, İŞE YARAMAZ DEĞİL! SİZİN GRUBUN AKSİNE.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Not Useless!
@@ -40279,10 +40279,10 @@ QuestTranslator_QuestData = {
     -- Head Technician Klazfit -> Baş Teknisyen Klazfit kalmıştır. Profit -> kâr. Back -> sırt. Kid -> evlat.
     ["40644"] = {
     ["Title"]="Petrol Çekmek",
-    ["Description"]="Bu adamların burada ne yapmayı planladıklarından emin değilim ama harika bir şeyi kaçırıyorlar. Petrol (Oil). Komik, değil mi? Girişim(Venture) Şirketi (Girişim Şti.(Venture Co.)) buraya petrol için gelmiş ve açıkça onu topluyorlar (salvaging). Birisi onlara bunu bizim için de topladıklarını söylemeli. Aptalca sorular sormazsa kendisine cömertçe ödeme (paid handsomely) yapılacak biri gidip bunun için onlara teşekkür etmeli ve aynı zamanda asıl Barut Kasabası'na (Powder Town) ait olanı kapmalı. Hepsini anladın mı yoksa senin için çizmem mi gerekiyor? 6 varile ihtiyacım var.",
+    ["Description"]="Bu adamların burada ne yapmayı planladıklarından emin değilim ama harika bir şeyi kaçırıyorlar. NEW_LINEPetrol. Komik, değil mi? Girişim Şti.(Venture Co.) buraya petrol için gelmiş ve açıkça onu topluyorlar. NEW_LINEBirisi onlara bunu bizim için de topladıklarını söylemeli. Aptalca sorular sormazsa kendisine cömertçe ödeme yapılacak biri gidip bunun için onlara teşekkür etmeli ve aynı zamanda asıl Barut Kasabası'na (Powder Town) ait olanı kapmalı. NEW_LINEHepsini anladın mı yoksa senin için çizmem mi gerekiyor? NEW_LINE6 varile ihtiyacım var.",
     ["Objectives"]="Taşpençe Dağları'ndaki Barut Kasabası'nda bulunan Baş Teknisyen Klazfit'e 6 Varil Karasand Petrolü (Barrels of Blacksand Oil) geri getir.",
-    ["Progress"]="Umarım sırtın (back) dayanır evlat.",
-    ["Completion"]="Ah, demek birisi gidip topladı, harika, harika, bu iyi bir kâr (profit) getirmeli.",
+    ["Progress"]="Umarım sırtın dayanır evlat.",
+    ["Completion"]="Ah, demek birisi gidip topladı, harika, harika, bu iyi bir kâr getirmeli.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Siphoning Oil
