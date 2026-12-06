@@ -1503,4 +1503,8 @@ QuestTranslator_BookData = {
 		["Title"] = "Acil Mesaj",
 		["Text"] = "\nUçurumgözcüsü Uzunboynuz'a Acil Mesaj\n\nE'thok Kampı'ndan kalabalık bir Sentor birliği ikmal kervanlarımızdan birine baskın düzenledi. Tüm ikmal malzemeleriyle birlikte kervanın tüm üyeleri de hayatını kaybetti. Bu, Sentorlar tarafından yapılmış cüretkar ve eşi benzeri görülmemiş bir saldırıydı ve korkarım ki gerisi de gelebilir."
 	},
+	["RESPECT.THE.RULES"] = {
+		["Title"] = "KURALLARA.SAYGI.DUYUN",
+		["Text"] = "\nPetrol Usta'sına saygı duyun.\n\nKaytarmak yok.\n\nPetrol Usta'sına saygı duyun.\n\nÖğle molası yok!\n\nPetrol Usta'sına saygı duyun...\n\nÇalışırken sigara ya da içki içmek yok!\n\nPetrol Usta'sına saygı duyun.\n\nŞu Hobgoblin hakkındaki aptal şakayı yapmayın!\n\nPetrol Usta'sına saygı duyun.\n\nMaaşınız ya da sözleşmeniz hakkında soru sormayın.\n\nPetrol Usta'sına saygı duyun.\n\nİş kazası diye bir şey yoktur.\n\nPetrol Usta'sına saygı duyun.\n\nSON KURAL: PETROL USTA'SINA SAYGI DUYUN"
+	},
 }
