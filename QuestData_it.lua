@@ -35555,9 +35555,9 @@ QuestTranslator_QuestData = {
     -- Electric Scales -> Elektrikli Pullar.
     ["40640"] = {
     ["Title"]="Nazz'ın Bir Planı Var",
-    ["Description"]='<Nazz getirdiğin belgeleri okur.> Vay canına, Undermine\'ın (Undermine) en iyi hali işte.\n\nO günleri hatırlıyorum. Goblin doğasından (Goblin nature) daha kötü bir şey yoktur, YOUR_NAME. Yukarıdakiler her zaman diğer grubu ölesiye çalıştırır. Ya diğer grup? Kırbaçlanmak yerine kamçı taşıyıcıları (whip bearers) olmaya çalışıyorlar. Daha kötüsü yok, HİÇBİR ŞEY, DAHA KÖTÜSÜ YOK.\n\nBu yüzden Sendika (the Union) çok daha iyi bir anlaşma; çoğumuz az çok eşit yaşıyoruz. Goblin doğası burada da geçerli ama farklı şekillerde ve ölçülerde. Her neyse, bir planım var.\n\nEn iyi yaptığın şeyi yapmanı istiyorum; oraya git, bir şeyleri öldür ve para karşılığında malları geri getir. Kolay. Kolay.',
+    ["Description"]='<Nazz getirdiğin belgeleri okur.> Vay canına, Undermine\'ın (Undermine) en iyi hali işte.\n\nO günleri hatırlıyorum. Goblin doğasından daha kötü bir şey yoktur, YOUR_NAME. Yukarıdakiler her zaman diğer grubu ölesiye çalıştırır. Ya diğer grup? Kırbaçlanmak yerine kamçı taşıyıcıları (whip bearers) olmaya çalışıyorlar. Daha kötüsü yok, HİÇBİR ŞEY, DAHA KÖTÜSÜ YOK.\n\nBu yüzden Sendika (the Union) çok daha iyi bir anlaşma; çoğumuz az çok eşit yaşıyoruz. Goblin doğası burada da geçerli ama farklı şekillerde ve ölçülerde. Her neyse, bir planım var.\n\nEn iyi yaptığın şeyi yapmanı istiyorum; oraya git, bir şeyleri öldür ve para karşılığında malları geri getir. Kolay. Kolay.',
     ["Objectives"]="Taşpençe Dağları'ndaki (Stonetalon Mountains) Barut Kasabası'nda (Powder Town) bulunan Nazz'a 5 Elektrikli Pul (Electric Scales) geri getir.",
-    ["Progress"]="Onlardan biri seni çarptı mı (zapped)?",
+    ["Progress"]="Onlardan biri seni çarptı mı?",
     ["Completion"]="Harika iş çocuk, yine beklentileri karşıladın!",
     ["minlevel"]="0",
     ["questlevel"]="0",
@@ -35817,7 +35817,7 @@ QuestTranslator_QuestData = {
     ["Description"]='Selam çocuk, gerçek bir iş yapmaya hazır mısın? NEW_LINEBenim gözetimim altında olacaksın; yerinde olsam ceplerimin ne kadar büyük olduğu konusunda endişelenirdim, çünkü eğer yeterince iyi bir iş çıkarıyorsan onları doldurmak üzereyim. NEW_LINEGeçmiş hikaye zamanı. Bendenizden bir not; çoğu zaman söylemek üzere olduğum şeyler dinleyici için cümle başına bir vergi gerektirir, ancak  Nert\'ten geldiğin için bunu, eh, görmezden gelmeye razıyım. NEW_LINEHer neyse, nerede kalmıştım, ah evet. Kendi dönemimde Undermine\'da büyük bir adamdım; kendi amaçlarım uğruna aldatmayacağım, yalan söylemeyeceğim, öldürmeyeceğim veya çalmayacağım hiç kimse, bak hiç kimse yoktu! NEW_LINE<Nash ellerini ovuşturur ve tenin ürpermeye başlarken kendi kendine sessizce kıkırdar.> NEW_LINEYok canım, endişelenme çocuk, o günler geride kaldı. Demek istediğim, ben ve Girişim Şti.(Venture Co.)\'nin bir geçmişi var ve özellikle de petrol sahalarını denetlemesi için gönderdikleri bu aptalla. NEW_LINEGit şu aptallardan birkaçını patakla ve onlar hakkında herhangi bir bilgi bulup bulamayacağına bak.',
     ["Objectives"]="Karakum Petrol Sahaları (Blacksand Oil Fields) çevresinde bulunan Girişim Şti.(Venture Co.) Çalışanlarından bilgi topla ve bunu Taşpençe Dağları'ndaki (Stonetalon Mountains) Barut Kasabası'nda (Powder Town) bulunan Kıdemli Ustabaşı Nazz Firecracker'a ulaştır.",
     ["Progress"]="Acele et ahbap, bu hançeri bilemeyi bitirmemi istemezsin.",
-    ["Completion"]="İşe yaramaz, tekrar ediyorum: İŞE YARAMAZ DEĞİL. Bunu duyuyor musunuz sizi lanet olası kurtçuklar ? <Nazz bütün kasabanın duyması için bağırır.> TEKRAR SÖYLÜYORUM, İŞE YARAMAZ DEĞİL! SİZİN GRUBUN AKSİNE.",
+    ["Completion"]="İşe yaramaz, tekrar ediyorum: İŞE YARAMAZ DEĞİL. Bunu duyuyor musunuz sizi lanet olası kurtçuklar? NEW_LINE<Nazz bütün kasabanın duyması için bağırır.> NEW_LINETEKRAR SÖYLÜYORUM, İŞE YARAMAZ DEĞİL! SİZİN GRUBUN AKSİNE.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Not Useless!
