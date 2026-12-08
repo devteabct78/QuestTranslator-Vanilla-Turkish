@@ -29153,7 +29153,7 @@ QuestTranslator_QuestData = {
     ["Description"]="Merhaba evlat, Durotar İşçi Sendikası'nın (Durotar Labor Union) burada, Taşpençe Dağları'nda (Stonetalon Mountains) başladığını biliyor muydun? Nert Patlartoz'un (Nert Blastentom)  kendisi Risk Ortaklığı (Venture Company) için çalışırdı, ta ki bırakıp gidene kadar. NEW_LINEBu iyi bir hikaye olsa da, Taşpençe'nin  kendisinin büyük bir Risk Ortaklığı faaliyeti yatağı haline geldiği gerçeğini değiştirmiyor. Hatta her şeyin başladığı o küçük vadide tam olarak ne olduğunu araştırmaya bile başladılar. Durotar İşçi Sendikası olarak izlerimizi elimizden geldiğince örtmeliyiz ve bu da hiçbir şeyi çözemediklerinden emin olmak için bazı paralı asker işleri gerektiriyor. Barut Kasabası'nın (Powder Town) hemen kuzeydoğusundaki Risk Kampı'na seyahat et. Barut Kasabası'ndan doğuya doğru çık ve oradaki dağların içinden geçen yolu bulana kadar kuzeye devam et. Oraya vardığında onları katlet, Risk Ortaklığı Kanıtlarını (Venture Company Evidence) ele geçir ve bana geri dön, basit.",
     ["Objectives"]="Barut Kasabası'nın kuzeydoğusundaki Risk Kampı'ndan Risk Ortaklığı Kanıtlarını ele geçir ve Taşpençe Dağları'ndaki Galmo Dişlianahtar'a (Galmo Tazzwrench) geri dön.",
     ["Progress"]="Ee, bir şeyler bulmada şansın yaver gitti mi?",
-    ["Completion"]="Bak sen şuna. Görünüşe göre sonuçta bir şeyler bulmuşlar. Onu hemen ellerinden kapmış olmamız iyi bir şey. Görev için iyi iş çıkardın paralı asker, iyi çalışma için ödeme olarak biraz sikke al. Biz Durotar İşçi Sendikası üyeleri iyi yapılan bir işin parasını veririz.",
+    ["Completion"]="Bak sen şuna. Görünüşe göre sonuçta bir şeyler bulmuşlar. Onu hemen ellerinden kapmış olmamız iyi bir şey. NEW_LINEGörev için iyi iş çıkardın paralı asker, iyi çalışma için ödeme olarak biraz sikke al. Biz Durotar İşçi Sendikası üyeleri iyi yapılan bir işin parasını veririz.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Durotar Labor Beginnings
@@ -31842,10 +31842,10 @@ QuestTranslator_QuestData = {
     -- Senior Foreman Nazz Firecracker -> Kıdemli Ustabaşı Nazz Maytap (Fire + Cracker).
     -- Powder Town -> Barut Kasabası, Stonetalon Mountains -> Taşpençe Dağları.
     ["Title"]="Büyük Parçalayıcı Hırsızlığı",
-    ["Description"]="Pekala, küçültme ışını (shrink ray) tamamlandı. Muhtemelen şu ahmak Higgle'ı öldürmek için neden lanet olası bir küçültme ışınına ihtiyacımız olduğunu merak ediyorsundur, değil mi? Şey, ihtiyacımız yok. Buna benim kişisel bir projem diyebilirsin. O tarlalara geri dönecek, B-33 Parçalayıcı'yı (B-33 Shredder) bulacak ve onu birkaç kez hırpalayacaksın. Pilot öldüğünde, otomatik olarak küçülmeye başlaması gerekir, sadece onu yerden al! Ona. ZARAR. VERME. Sadece netleştirmek istedim; onu iyice hırpaladıktan sonra küçültme ışınını kullanacak, cebine atacak ve bana geri geleceksin. Sen bu tantanayı koparırken, benim bir arkadaşım da patronlarının yerini tespit ediyor olacak.",
+    ["Description"]="Pekala, küçültme ışını tamamlandı. Muhtemelen şu ahmak Higgle'ı öldürmek için neden lanet olası bir küçültme ışınına ihtiyacımız olduğunu merak ediyorsundur, değil mi? Şey, ihtiyacımız yok. Buna benim kişisel bir projem diyebilirsin. O tarlalara geri dönecek, B-33 Parçalayıcı'yı (B-33 Shredder) bulacak ve onu birkaç kez hırpalayacaksın. Pilot öldüğünde, otomatik olarak küçülmeye başlaması gerekir, sadece onu yerden al! NEW_LINEOna. ZARAR. VERME. NEW_LINESadece netleştirmek istedim; onu iyice hırpaladıktan sonra küçültme ışınını kullanacak, cebine atacak ve bana geri geleceksin. Sen bu tantanayı koparırken, benim bir arkadaşım da patronlarının yerini tespit ediyor olacak.",
     ["Objectives"]="B-33 Parçalayıcı'yı çal ve Taşpençe Dağları'ndaki (Stonetalon Mountains) Barut Kasabası'nda (Powder Town) bulunan Kıdemli Ustabaşı Nazz Maytap'a (Senior Foreman Nazz Firecracker) geri getir.",
     ["Progress"]="Bunu unutma! Uzun süre küçülmüş olarak kalmayacaktır, o yüzden acele et!",
-    ["Completion"]="Çabuk çıkar onu ve yere yerleştir. <Nash sırıtır.> Sonunda benim de kendime ait bir parçalayıcım (shredder) oldu.",
+    ["Completion"]="Çabuk çıkar onu ve yere yerleştir. NEW_LINE<Nash sırıtır.> NEW_LINESonunda benim de kendime ait bir parçalayıcım oldu.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Grand Theft Shredder
