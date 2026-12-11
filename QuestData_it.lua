@@ -22284,7 +22284,7 @@ QuestTranslator_QuestData = {
 -- A Brother's Worried Mind
     ["70020"] = {
     ["Title"]="Bir Abinin Endişeli Zihni",
-    ["Description"]="Küçük kardeşim Taupo yetenekli bir druid ve benim asla olamayacağım kadar başarılı ama o hala benim küçük kardeşim.Diğer şeylerin yanı sıra demonic yozlaşmaya yardım etmek için Warsong Lumber Camp'e gidiyordu. Felfire Hill'den geçmek zorunda olduğu için başının belaya girmesinden korkuyorum.Lütfen küçük kardeşimi bul; bunu kendim yapardım ama onun yetersiz olduğunu düşündüğümü sanmasını istemiyorum, yine de endişeleniyorum. Çok uzun zaman önce ayrılmadı, doğuya giden ana yolu takip ediyordu, Lumber Camp'e giden yol orası.",
+    ["Description"]="Küçük kardeşim Taupo yetenekli bir druid ve benim asla olamayacağım kadar başarılı ama o hala benim küçük kardeşim.NEW_LINEDiğer şeylerin yanı sıra demonic yozlaşmaya yardım etmek için Warsong Lumber Camp'e gidiyordu. Felfire Hill'den geçmek zorunda olduğu için başının belaya girmesinden korkuyorum.NEW_LINELütfen küçük kardeşimi bul; bunu kendim yapardım ama onun yetersiz olduğunu düşündüğümü sanmasını istemiyorum, yine de endişeleniyorum. Çok uzun zaman önce ayrılmadı, doğuya giden ana yolu takip ediyordu, Lumber Camp'e giden yol orası.",
     ["Objectives"]="Loruk'un kardeşi Taupo Foreststrider'ı Felfire Hill'in başlangıcında bulun.",
     ["Progress"]="Evet?",
     ["Completion"]="Loruk beni kontrol etmen için seni mi gönderdi? Hala benim boynuzsuz küçük bir buzağı olduğumu mu düşünüyor?",
@@ -28707,7 +28707,7 @@ QuestTranslator_QuestData = {
     ["70023"] = {
     -- Commander Grushak -> Komutan Grushak, Lumber Camp -> Kereste Kampı, Hawkspear -> Şahinmızrağı, Norvok, Earthmother -> Toprak Ana.
     ["Title"]="Komutan Grushak'a Rapor",
-    ["Description"]="Yakın zamanda hiçbir yere gitmeyeceğimin farkındayım YOUR_NAME, bana o şekilde dik dik bakmana gerek yok. Raporumu Komutan Grushak'a vermen gerekecek, ona seni benim gönderdiğimi söyle, seni yanında görmekten memnun olacaktır; biraz katıdır ama orada seni hayatta tutacak olan da budur. Kereste Kampı'na (Lumber Camp) ulaştığında onu ilk kulede ara. Ancak kişisel bir istek olarak, mızrağıma göz kulak ol; yılların tarihini taşıyor, ilk Şahinmızrağı'ndan (Hawkspear) sonuncusuna kadar soyumdan geçti ve iblislerin elinde kaybolmasını istemiyorum. Güvenle seyahat et dostum ve Toprak Ana (the Earthmother) sana rehberlik etsin.",
+    ["Description"]="Yakın zamanda hiçbir yere gitmeyeceğimin farkındayım YOUR_NAME, bana o şekilde dik dik bakmana gerek yok. NEW_LINERaporumu Komutan Grushak'a vermen gerekecek, ona seni benim gönderdiğimi söyle, seni yanında görmekten memnun olacaktır; biraz katıdır ama orada seni hayatta tutacak olan da budur. Kereste Kampı'na (Lumber Camp) ulaştığında onu ilk kulede ara. NEW_LINEAncak kişisel bir istek olarak, mızrağıma göz kulak ol; yılların tarihini taşıyor, ilk Şahinmızrağı'ndan (Hawkspear) sonuncusuna kadar soyumdan geçti ve iblislerin elinde kaybolmasını istemiyorum. NEW_LINEGüvenle seyahat et dostum ve Toprak Ana sana rehberlik etsin.",
     ["Objectives"]="Kereste Kampı'ndaki (Lumber Camp) Komutan Grushak'a rapor ver.",
     ["Progress"]="Evet?",
     ["Completion"]="Bu raporu bana başka birinin vermesini bekliyordum, YOUR_RACE, Norvok'a ne oldu?",
@@ -30001,7 +30001,7 @@ QuestTranslator_QuestData = {
     -- Wildthorn Lurkers -> Yabanidiken Sinsileri, Peons -> Ameleler/İşçiler, Laborers -> İşçiler.
     -- Warsong Lumber Camp -> Savaşşarkısı Kereste Kampı.
     ["Title"]="Yabanidiken Tehdidi",
-    ["Description"]="Kamp, sıfırdan inşa edildiği günkü kadar üretken, ki bu açıkçası hiçbir şey ifade etmiyor. Yabanidiken Sinsileri (Wildthorn Lurkers) kampımıza dadandı; amelelere (peons) ve işçilere zor anlar yaşatıyorlar, gözcülerim onları katletmek için ellerinden geleni yapsalar da bu yeterli olmuyor. Git ve davaya yardım et, YOUR_NAME; ne de olsa bu raporu getirmeni yardımını gönüllü olarak sunmak olarak görüyorum, kampı yabanidiken tehdidinden temizle, ben de ödüllendirilmeni sağlayayım.",
+    ["Description"]="Kamp, sıfırdan inşa edildiği günkü kadar üretken, ki bu açıkçası hiçbir şey ifade etmiyor. NEW_LINEYabanidiken Sinsileri (Wildthorn Lurkers) kampımıza dadandı; amelelere ve işçilere zor anlar yaşatıyorlar, gözcülerim onları katletmek için ellerinden geleni yapsalar da bu yeterli olmuyor. NEW_LINEGit ve davaya yardım et, YOUR_NAME; ne de olsa bu raporu getirmeni yardımını gönüllü olarak sunmak olarak görüyorum, kampı yabanidiken tehdidinden temizle, ben de ödüllendirilmeni sağlayayım.",
     ["Objectives"]="Savaşşarkısı Kereste Kampı'ndaki (Warsong Lumber Camp) 10 Yabanidiken Sinsisi'ni öldür.",
     ["Progress"]="Kampı yabanidiken tehdidinden temizle, ben de ödüllendirilmeni sağlayayım.",
     ["Completion"]="Çoktan bitti mi?",
@@ -35798,10 +35798,10 @@ QuestTranslator_QuestData = {
     -- Searing Infernals -> Yakıcı Cehennemlikler (Searing + Infernal). Felguards -> Felmuhafızları (WoW iblis birimi).
     ["70022"] = {
     ["Title"]="Mızraklı Norvok",
-    ["Description"]="İblislerle karşılaştığımda Warsong Kereste Kampı'na (Warsong Lumber Camp) gidiyordum; eğer bu druid olmasaydı başaramazdım. Buradaki sabit Komutan Grushak'a hitaben yazılmış çok önemli bir raporum var, hemen acele ederdim ama yaralar (wounds) henüz acımdan kurtulmama izin vermedi ve mızrağım (spear) savaşta kayboldu. Taupo beni iyileştirirken senden onu bulmanı istiyorum. Onu ararken - hiçbir iblisi bağışlama.",
+    ["Description"]="İblislerle karşılaştığımda Warsong Kereste Kampı'na (Warsong Lumber Camp) gidiyordum; eğer bu druid olmasaydı başaramazdım. NEW_LINEBuradaki sabit Komutan Grushak'a hitaben yazılmış çok önemli bir raporum var, hemen acele ederdim ama yaralar henüz acımdan kurtulmama izin vermedi ve mızrağım savaşta kayboldu. NEW_LINETaupo beni iyileştirirken senden onu bulmanı istiyorum. Onu ararken - hiçbir iblisi bağışlama.",
     ["Objectives"]="10 Yakıcı Cehennemlik (Searing Infernals) ve 10 Felmuhafızı (Felguards) öldür.",
     ["Progress"]="Evet?",
-    ["Completion"]="Boynuzlarım (horns) hazır ve bilenmiş, heyhat mızrağım o iblisler tarafından çalındı; o yaratıklar Toprak Ana'nın (Earthmother) onun üzerindeki lütuflarını hissetti! Bu senin suçun değil YOUR_NAME, onlarla cesurca savaştın ve bunun için sana borçluyum, al bakalım, minnettarlığımın bir nişanesi olarak bu kolyeye sahip ol.",
+    ["Completion"]="Boynuzlarım hazır ve bilenmiş, heyhat mızrağım o iblisler tarafından çalındı; o yaratıklar Toprak Ana'nın onun üzerindeki lütuflarını hissetti! NEW_LINEBu senin suçun değil YOUR_NAME, onlarla cesurca savaştın ve bunun için sana borçluyum, al bakalım, minnettarlığımın bir nişanesi olarak bu kolyeye sahip ol.",
     ["minlevel"]="0",
     ["questlevel"]="0",
     }, -- end Norvok of the Spear
@@ -41415,7 +41415,7 @@ QuestTranslator_QuestData = {
     -- YOUR_NAME -> YOUR_NAME, balance -> denge.
     ["70021"] = {
     ["Title"]="Taupo'nun Görevi",
-    ["Description"]="Böylesine endişeli bir ağabeyle (elder brother) doğmak Toprak Ana'nın (Earthmother) bir lütfuydu ve kaderin (fate) cilvesiyle işte tam da ihtiyacım olan yardım olarak oradasın. Kereste Kampı'na (Lumber Camp) doğru yol alırken, bu Tauren'in o iblislerle (demons) cesurca savaştığını gördüm ve yaralarıyla (wounds) ilgilenmek için durdum. Becerilerim kanamasını durdurmaya yardımcı oldu ancak onu tamamen iyileştirmek için bir merheme (salve) ihtiyacımız var. Nehirde Bataklıkçıklar (Boglings) bulacaksın, onları katlet ve bana çekirdeklerini (cores) getir; en yeni arkadaşımızın tekrar ayağa kalkmasına yardımcı olacaklar ve endişelenme YOUR_NAME, bunların hepsi denge (balance) adına.",
+    ["Description"]="Böylesine endişeli bir ağabeyle doğmak Toprak Ana'nın bir lütfuydu ve kaderin cilvesiyle işte tam da ihtiyacım olan yardım olarak oradasın. NEW_LINEKereste Kampı'na (Lumber Camp) doğru yol alırken, bu Tauren'in o iblislerle cesurca savaştığını gördüm ve yaralarıyla ilgilenmek için durdum. Becerilerim kanamasını durdurmaya yardımcı oldu ancak onu tamamen iyileştirmek için bir merheme ihtiyacımız var. NEW_LINENehirde Bataklıkçıklar (Boglings) bulacaksın, onları katlet ve bana çekirdeklerini getir; en yeni arkadaşımızın tekrar ayağa kalkmasına yardımcı olacaklar ve endişelenme YOUR_NAME, bunların hepsi denge adına.",
     ["Objectives"]="Taupo'ya 10 Bataklık Yaratığı Çekirdeği (Bog Creatures' Cores) getir.",
     ["Progress"]="Evet?",
     ["Completion"]="Teşekkür ederim YOUR_NAME, bu arkadaşımızı iyileştirecektir.",
